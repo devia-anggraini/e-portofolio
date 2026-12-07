@@ -1,18 +1,2110 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#050914"><title>Devia Anggraini — Digital Portfolio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DEVIA — Digital Portfolio</title>
+
 <style>
-:root{--bg:#050914;--line:#ffffff1a;--text:#f6f7fb;--muted:#a0a9bb;--blue:#2864f0;--cyan:#83adff;--w:1120px}*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:90px}body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;overflow-x:hidden}body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.3;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='450' height='400' viewBox='0 0 450 400'%3E%3Cg fill='none' stroke='%237c91b4' stroke-opacity='.3'%3E%3Cpath d='M-40 50Q10 10 54 54t89 10q45-47 87-10t87 2q50-40 93 6M-20 95q55-43 92 1t88 2q47-40 91 0t91-2q54-40 100 0M-30 215q48-42 94 0t90 0q48-42 94 0t90 0q50-35 104 0M-20 270q48-40 92 2t90-1q48-42 94 1t90-1q50-35 100 0M20 350q50-40 90 0t90 0q50-40 90 0t90 0'/%3E%3C/g%3E%3C/svg%3E") center/480px auto;mask-image:linear-gradient(#000 10%,#000 75%,transparent)}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit}.wrap{width:min(var(--w),calc(100% - 42px));margin:auto}.nav-shell{position:fixed;z-index:20;top:17px;left:50%;transform:translateX(-50%);max-width:calc(100% - 24px)}.nav{display:flex;gap:4px;padding:5px 7px;border:1px solid var(--line);border-radius:99px;background:#101726d9;backdrop-filter:blur(18px);box-shadow:0 12px 40px #0005}.nav a{padding:10px 18px;border-radius:99px;color:#d4d9e3;font-size:.73rem;font-weight:700;transition:.25s}.nav a:hover,.nav a.active{background:var(--blue);color:white;box-shadow:0 4px 18px #2864f055}.menu{display:none;background:none;border:0;padding:8px 12px}.hero{height:100svh;min-height:600px;position:relative;display:grid;place-items:center;overflow:hidden;text-align:center;isolation:isolate;padding:100px 20px 60px}.hero-bg{position:absolute;inset:-2%;z-index:-2;background:linear-gradient(180deg,#05091422,#05091444 57%,var(--bg) 100%),url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=2200&q=85') center 48%/cover}.hero-content{max-width:1000px}.hero-kicker{display:inline-flex;align-items:center;gap:9px;color:#c5d7ff;font-size:.68rem;letter-spacing:.18em;margin-bottom:20px}.hero-kicker:before{content:"";width:22px;height:1px;background:var(--cyan)}h1{font:800 clamp(3rem,9vw,7.2rem)/.98 Manrope,sans-serif;letter-spacing:-.07em;text-shadow:0 8px 35px #0009}h1 span{display:block}.hero p{margin:18px auto 0;color:#e3e9f4;text-shadow:0 2px 14px #000;font-size:clamp(.9rem,2vw,1.08rem)}.actions{display:flex;justify-content:center;gap:11px;margin-top:27px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 17px;border:1px solid #ffffff44;border-radius:11px;background:#0a1225bb;backdrop-filter:blur(8px);font-size:.77rem;font-weight:700;transition:.25s}.btn.primary{background:var(--blue);border-color:var(--blue)}.btn:hover{transform:translateY(-3px);box-shadow:0 10px 28px #2864f044}.scroll{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);font-size:.62rem;letter-spacing:.16em;color:#d1d9e7}.section{padding:92px 0}.eyebrow{font-size:.67rem;letter-spacing:.16em;color:#9bbaff;font-weight:700;text-transform:uppercase}.title{font:800 clamp(2.2rem,5vw,3.8rem)/1.08 Manrope,sans-serif;letter-spacing:-.055em;margin:12px 0}.muted{color:var(--muted);line-height:1.85}.blue{color:var(--cyan)}.glass{background:linear-gradient(145deg,#1a2130c2,#080d18df);border:1px solid var(--line);border-radius:20px;backdrop-filter:blur(14px)}.about{display:grid;grid-template-columns:1fr .8fr 1fr;gap:35px;align-items:center;margin-top:28px}.about-copy{font-size:.88rem;line-height:1.85;color:#c8cfdd}.about-copy p+p{margin-top:13px}.name{font:800 clamp(2rem,4vw,3.3rem)/1.04 Manrope,sans-serif;letter-spacing:-.05em;margin:12px 0}.name em{font-style:normal;color:#5a89ff}.portrait{height:365px;position:relative;display:grid;place-items:end center;overflow:hidden}.portrait:before{content:"";position:absolute;inset:25px 3px 0;border-radius:48% 48% 15px 15px;background:radial-gradient(ellipse at 50% 35%,#263d6a,#111b31 60%,transparent 73%)}.portrait img{position:relative;width:90%;height:100%;object-fit:cover;object-position:center 25%;border-radius:48% 48% 12px 12px;mask-image:linear-gradient(#000 75%,transparent)}.portrait-fallback{position:absolute;inset:0;display:grid;place-items:center;color:#8aa3d1;font:800 4rem Manrope,sans-serif}.facts{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:18px}.fact{padding:11px;border:1px solid var(--line);border-radius:10px;background:#ffffff06}.fact small{display:block;color:#9aa7bf;font-size:.61rem;margin-bottom:4px}.fact strong{font-size:.72rem}.journey{display:grid;grid-template-columns:1fr 1fr;gap:42px;margin-top:25px}.timeline{margin-top:18px;border-left:1px solid #839bc744;padding-left:22px}.timeline article{position:relative;padding:0 0 21px}.timeline article:before{content:"";position:absolute;left:-28px;top:4px;width:10px;height:10px;border:2px solid #9db9ff;background:#09101e;border-radius:50%;box-shadow:0 0 13px #4f80ff77}.timeline small{font-size:.63rem;color:#91a9d8}.timeline h3{font:700 .93rem Manrope,sans-serif;margin:5px 0}.timeline p{font-size:.76rem;color:var(--muted);line-height:1.7}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:25px}.project{padding:20px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,#1a2130c2,#080d18df);transition:.3s}.project:hover{transform:translateY(-5px);border-color:#8baaff88}.project h3{font:700 1rem Manrope,sans-serif;margin:10px 0}.project p{font-size:.78rem;color:var(--muted);line-height:1.7}.project .index{color:var(--cyan);font-size:.63rem}.project .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:13px}.tag{border:1px solid var(--line);border-radius:99px;padding:5px 8px;color:#bfcae0;font-size:.6rem}.project-link{display:inline-block;margin-top:15px;color:#9bbaff;font-size:.7rem;font-weight:700}.contact{padding:clamp(28px,6vw,58px);overflow:hidden}.contact h2{max-width:780px;font:800 clamp(2.4rem,7vw,5.1rem)/.98 Manrope,sans-serif;letter-spacing:-.06em}.contact p{margin:17px 0;color:var(--muted)}.social{display:inline-block;padding:11px 15px;border:1px solid var(--line);border-radius:10px;font-size:.75rem}.footer{padding:22px 0 34px;border-top:1px solid var(--line);color:#8590a3;font-size:.68rem}.footer-inner{display:flex;justify-content:space-between}.reveal{opacity:0;transform:translateY(24px);transition:.7s}.reveal.visible{opacity:1;transform:none}@media(max-width:850px){.about{grid-template-columns:1fr .8fr;gap:22px}.portrait{grid-column:2;grid-row:1/3;height:320px}.about-copy:last-child{grid-column:1/-1}.cards{grid-template-columns:repeat(2,1fr)}}@media(max-width:620px){.nav-shell{top:10px}.nav{gap:0;padding:4px}.nav a{padding:9px 12px;font-size:.68rem}.nav a:nth-of-type(n+4){display:none}.menu{display:block}.nav.open{flex-wrap:wrap;justify-content:center;border-radius:18px}.nav.open a{display:block}.hero{min-height:90svh}.hero h1{font-size:clamp(2.8rem,12vw,5rem)}.about{display:flex;flex-direction:column}.portrait{order:0;width:min(310px,90%);align-self:center;height:320px}.about-copy{order:1}.about-copy:last-child{order:2}.journey{grid-template-columns:1fr;gap:28px}.cards{grid-template-columns:1fr}.section{padding:68px 0}.wrap{width:calc(100% - 34px)}.footer-inner{flex-direction:column}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
-</style></head><body>
-<div class="nav-shell"><nav class="nav" id="nav"><a class="active" href="#home">Home</a><a href="#about">About</a><a href="portfolio.html">Portfolio</a><a href="#contact">Contact</a><button class="menu" id="menu" aria-label="Menu" aria-expanded="false">☰</button></nav></div>
-<header class="hero" id="home"><div class="hero-bg"></div><div class="hero-content"><div class="hero-kicker">PERSONAL DIGITAL PORTFOLIO & JOURNAL</div><h1>WELCOME TO MY<br><span>PORTFOLIO</span></h1><p>Devia Anggraini · Student, Learner, and Creative Explorer</p><div class="actions"><a class="btn primary" href="#about">Explore my journey ↘</a><a class="btn" href="portfolio.html">Enter portfolio ↗</a></div></div><a class="scroll" href="#about">SCROLL TO EXPLORE</a></header>
-<main><section class="section" id="about"><div class="wrap"><div class="eyebrow reveal">01 / ABOUT ME</div><div class="about"><div class="about-copy reveal"><h2 class="name"><em>Hi, I'm</em><br>Devia Anggraini</h2><p>Pelajar SMKN 3 Jepara jurusan Teknik Jaringan Komputer dan Telekomunikasi. Saya tertarik pada teknologi, networking, IT support, web development, design, photography, dan digital creativity.</p><div class="facts"><div class="fact"><small>EDUCATION</small><strong>SMKN 3 Jepara</strong></div><div class="fact"><small>CLASS</small><strong>XII TJKT 1</strong></div></div></div><div class="portrait reveal"><div class="portrait-fallback">DA</div><img src="foto-profil.jpg" alt="Devia Anggraini" onerror="this.style.display='none'"></div><div class="about-copy reveal"><p>Saya senang mencoba hal baru, mengembangkan kemampuan, serta mendokumentasikan proses belajar dan pengalaman.</p><p>Website ini menjadi jurnal perjalanan sekolah dan PKL di DISKOMINFO JEPARA.</p><div class="facts"><div class="fact"><small>MAJOR</small><strong>TJKT</strong></div><div class="fact"><small>MOTTO</small><strong>Belajar & berkembang</strong></div></div></div></div></div></section>
-<section class="section" id="journey"><div class="wrap"><div class="eyebrow reveal">02 / MY JOURNEY</div><h2 class="title reveal">Education & <span class="blue">Experience</span></h2><p class="muted reveal">Perjalanan belajar dan praktik. Periode dapat dilengkapi sesuai pengalaman.</p><div class="journey"><div class="reveal"><div class="eyebrow">Education</div><div class="timeline"><article><small>PERIODE BELUM DITAMBAHKAN</small><h3>SMKN 3 Jepara</h3><p>Teknik Jaringan Komputer dan Telekomunikasi · XII TJKT 1.</p></article><article><small>LEARNING JOURNEY</small><h3>Networking & Creative Technology</h3><p>Catat pembelajaran, praktik, proyek, dan kegiatan sekolah.</p></article></div></div><div class="reveal"><div class="eyebrow">Experience</div><div class="timeline"><article><small>PKL · PERIODE BELUM DITAMBAHKAN</small><h3>DISKOMINFO JEPARA</h3><p>Ruang untuk menambahkan kegiatan, pekerjaan, pengalaman, dan hal baru yang dipelajari.</p></article></div></div></div></div></section>
-<section class="section" id="featured"><div class="wrap"><div class="eyebrow reveal">03 / SELECTED WORK</div><h2 class="title reveal">Made while <span class="blue">learning.</span></h2><div class="cards"><article class="project reveal"><span class="index">PROJECT 01</span><h3>Spider-Man Gesture</h3><p>Computer vision dengan Python, MediaPipe, dan OpenCV.</p><div class="tags"><span class="tag">PYTHON</span><span class="tag">MEDIAPIPE</span><span class="tag">OPENCV</span></div><a class="project-link" href="spiderman.html">Buka proyek ↗</a></article><article class="project reveal"><span class="index">PROJECT 02</span><h3>Cisco BGP Lab</h3><p>Praktik konfigurasi jaringan Cisco menggunakan BGP.</p><div class="tags"><span class="tag">CISCO</span><span class="tag">BGP</span><span class="tag">NETWORKING</span></div><a class="project-link" href="https://drive.google.com/file/d/1BHR3utYmcujvFZZ_FgQJo3K-5HiXB_yc/view?usp=drive_link" target="_blank" rel="noopener">Buka dokumentasi ↗</a></article><article class="project reveal"><span class="index">PROJECT 03</span><h3>Blur Gesture</h3><p>Project Python, MediaPipe, dan OpenCV untuk efek blur.</p><div class="tags"><span class="tag">PYTHON</span><span class="tag">OPENCV</span></div><a class="project-link" href="blur.html">Buka proyek ↗</a></article></div></div></section>
-<section class="section" id="contact"><div class="wrap"><div class="contact glass reveal"><div class="eyebrow">04 / LET'S CONNECT</div><h2>LET'S CONNECT AND CREATE SOMETHING GREAT.</h2><p>Terima kasih sudah mengunjungi portfolio saya.</p><a class="social" href="https://www.instagram.com/lignefora?igsh=d2VscXlvMHRhNWRq&igsi=d2VscXlvMHRhNWRq" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div></div></section></main>
-<footer class="footer"><div class="wrap footer-inner"><span>© <span id="year"></span> Devia Anggraini · SMKN 3 Jepara</span><a href="portfolio.html">Portfolio & archive ↗</a></div></footer>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#030507;
+    color:#f5f7fa;
+    font-family:Inter,sans-serif;
+    overflow-x:hidden;
+}
+
+/* =========================
+   VARIABLES
+========================= */
+
+:root{
+    --green:#63ff9f;
+    --cyan:#53dcff;
+    --purple:#a98cff;
+    --dark:#030507;
+    --card:rgba(12,17,24,.72);
+    --line:rgba(255,255,255,.09);
+    --muted:#84909f;
+}
+
+/* =========================
+   LOADING SCREEN
+========================= */
+
+.loader{
+    position:fixed;
+    inset:0;
+    z-index:99999;
+    background:#030507;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+    transition:1s;
+}
+
+.loader.hide{
+    opacity:0;
+    pointer-events:none;
+}
+
+.loader-logo{
+    font-family:"Space Mono",monospace;
+    font-size:clamp(25px,5vw,55px);
+    letter-spacing:5px;
+}
+
+.loader-logo span{
+    color:var(--green);
+}
+
+.loader-bar{
+    width:250px;
+    height:2px;
+    background:#1b232c;
+    margin-top:25px;
+    overflow:hidden;
+}
+
+.loader-bar div{
+    height:100%;
+    width:0;
+    background:var(--green);
+    box-shadow:0 0 15px var(--green);
+    animation:loading 2s forwards;
+}
+
+@keyframes loading{
+    to{width:100%}
+}
+
+.loader-text{
+    font:11px "Space Mono",monospace;
+    color:#687482;
+    margin-top:12px;
+}
+
+/* =========================
+   CURSOR
+========================= */
+
+.cursor{
+    position:fixed;
+    width:12px;
+    height:12px;
+    border-radius:50%;
+    background:var(--green);
+    box-shadow:0 0 20px var(--green);
+    pointer-events:none;
+    z-index:99998;
+    transform:translate(-50%,-50%);
+    transition:.05s;
+}
+
+.cursor-ring{
+    position:fixed;
+    width:40px;
+    height:40px;
+    border:1px solid rgba(99,255,159,.45);
+    border-radius:50%;
+    pointer-events:none;
+    z-index:99997;
+    transform:translate(-50%,-50%);
+    transition:.12s ease;
+}
+
+@media(max-width:700px){
+    .cursor,.cursor-ring{
+        display:none;
+    }
+}
+
+/* =========================
+   BACKGROUND
+========================= */
+
+.grid{
+    position:fixed;
+    inset:0;
+    z-index:-5;
+
+    background-image:
+        linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),
+        linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);
+
+    background-size:50px 50px;
+
+    mask-image:linear-gradient(
+        to bottom,
+        black 0%,
+        black 60%,
+        transparent 100%
+    );
+}
+
+.glow{
+    position:fixed;
+    width:500px;
+    height:500px;
+    border-radius:50%;
+    pointer-events:none;
+    z-index:-4;
+    filter:blur(120px);
+    opacity:.12;
+}
+
+.glow.one{
+    background:var(--green);
+    top:-200px;
+    left:-200px;
+}
+
+.glow.two{
+    background:var(--cyan);
+    right:-200px;
+    top:30%;
+}
+
+.glow.three{
+    background:var(--purple);
+    bottom:-250px;
+    left:30%;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:1000;
+    transition:.4s;
+}
+
+nav.scrolled{
+    background:rgba(3,5,7,.78);
+    backdrop-filter:blur(20px);
+    border-bottom:1px solid var(--line);
+}
+
+.nav{
+    max-width:1250px;
+    height:80px;
+    margin:auto;
+    padding:0 25px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.logo{
+    font-family:"Space Mono",monospace;
+    font-size:18px;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+.logo span{
+    color:var(--green);
+}
+
+.links{
+    display:flex;
+    gap:7px;
+    list-style:none;
+}
+
+.links a{
+    padding:10px 13px;
+    color:#7e8997;
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:1px;
+    transition:.25s;
+}
+
+.links a:hover,
+.links a.active{
+    color:white;
+}
+
+.links a.active{
+    color:var(--green);
+}
+
+.menu{
+    display:none;
+    background:none;
+    border:1px solid var(--line);
+    color:white;
+    width:42px;
+    height:42px;
+    border-radius:10px;
+    font-size:20px;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    min-height:100vh;
+    max-width:1250px;
+    margin:auto;
+    padding:140px 25px 80px;
+
+    display:grid;
+    grid-template-columns:1.15fr .85fr;
+    align-items:center;
+    gap:70px;
+}
+
+.hero-content{
+    position:relative;
+}
+
+.command{
+    font:12px "Space Mono",monospace;
+    color:#697582;
+    margin-bottom:25px;
+}
+
+.command span{
+    color:var(--green);
+}
+
+.hero h1{
+    font-size:clamp(65px,10vw,140px);
+    line-height:.82;
+    letter-spacing:-8px;
+    font-weight:900;
+}
+
+.hero h1 .outline{
+    color:transparent;
+    -webkit-text-stroke:1px rgba(255,255,255,.38);
+}
+
+.hero h1 .green{
+    color:var(--green);
+    text-shadow:0 0 50px rgba(99,255,159,.15);
+}
+
+.hero-desc{
+    margin-top:35px;
+    max-width:600px;
+    color:#8994a2;
+    font-size:17px;
+    line-height:1.8;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:12px;
+    margin-top:35px;
+}
+
+.btn{
+    padding:14px 20px;
+    border-radius:10px;
+    border:1px solid var(--line);
+    font-size:12px;
+    font-weight:800;
+    transition:.3s;
+}
+
+.btn.main{
+    background:var(--green);
+    color:#031007;
+}
+
+.btn.main:hover{
+    transform:translateY(-4px);
+    box-shadow:0 15px 40px rgba(99,255,159,.18);
+}
+
+.btn.dark{
+    background:rgba(255,255,255,.035);
+}
+
+.btn.dark:hover{
+    border-color:var(--green);
+    transform:translateY(-4px);
+}
+
+/* =========================
+   HOLOGRAM PROFILE
+========================= */
+
+.profile{
+    position:relative;
+    max-width:400px;
+    margin:auto;
+}
+
+.profile::before{
+    content:"";
+    position:absolute;
+    inset:-30px;
+    border:1px solid rgba(99,255,159,.12);
+    border-radius:50%;
+    animation:spin 18s linear infinite;
+}
+
+.profile::after{
+    content:"";
+    position:absolute;
+    inset:-70px;
+    border:1px dashed rgba(83,220,255,.08);
+    border-radius:50%;
+    animation:spin 25s linear infinite reverse;
+}
+
+@keyframes spin{
+    to{transform:rotate(360deg)}
+}
+
+.photo-box{
+    position:relative;
+    z-index:2;
+    padding:10px;
+    border:1px solid rgba(255,255,255,.12);
+    background:linear-gradient(
+        145deg,
+        rgba(255,255,255,.1),
+        rgba(255,255,255,.02)
+    );
+    border-radius:28px;
+    box-shadow:
+        0 50px 100px rgba(0,0,0,.5),
+        0 0 70px rgba(99,255,159,.07);
+    transform-style:preserve-3d;
+}
+
+.photo-box img{
+    display:block;
+    width:100%;
+    aspect-ratio:4/5;
+    object-fit:cover;
+    border-radius:20px;
+}
+
+.scan{
+    position:absolute;
+    left:10px;
+    right:10px;
+    top:10px;
+    height:2px;
+    background:var(--green);
+    box-shadow:0 0 15px var(--green);
+    opacity:.7;
+    animation:scan 3s linear infinite;
+}
+
+@keyframes scan{
+    0%{top:10px}
+    50%{top:calc(100% - 12px)}
+    100%{top:10px}
+}
+
+.profile-label{
+    position:absolute;
+    z-index:4;
+    bottom:25px;
+    left:25px;
+    right:25px;
+    padding:17px;
+
+    background:rgba(3,5,7,.75);
+    backdrop-filter:blur(15px);
+    border:1px solid var(--line);
+    border-radius:13px;
+}
+
+.profile-label small{
+    font:10px "Space Mono",monospace;
+    color:var(--green);
+}
+
+.profile-label h3{
+    margin-top:5px;
+    font-size:18px;
+}
+
+/* =========================
+   SECTIONS
+========================= */
+
+section{
+    max-width:1250px;
+    margin:auto;
+    padding:130px 25px;
+}
+
+.label{
+    font:11px "Space Mono",monospace;
+    color:var(--green);
+    letter-spacing:3px;
+    margin-bottom:15px;
+}
+
+.title{
+    font-size:clamp(40px,6vw,75px);
+    line-height:.95;
+    letter-spacing:-4px;
+    margin-bottom:20px;
+}
+
+.title span{
+    color:var(--green);
+}
+
+.desc{
+    color:var(--muted);
+    line-height:1.8;
+    max-width:650px;
+}
+
+/* =========================
+   ABOUT
+========================= */
+
+.about{
+    display:grid;
+    grid-template-columns:.8fr 1.2fr;
+    gap:80px;
+}
+
+.about-card{
+    border:1px solid var(--line);
+    background:var(--card);
+    backdrop-filter:blur(20px);
+    padding:35px;
+    border-radius:22px;
+}
+
+.about-card p{
+    color:#8d98a7;
+    line-height:1.9;
+    margin-bottom:18px;
+}
+
+.about-card p:last-child{
+    margin-bottom:0;
+}
+
+.code{
+    margin-top:25px;
+    background:#020405;
+    border:1px solid var(--line);
+    border-radius:12px;
+    padding:20px;
+    font:11px/2 "Space Mono",monospace;
+    color:#75818e;
+}
+
+.code .g{color:var(--green)}
+.code .c{color:var(--cyan)}
+.code .p{color:#a98cff}
+
+/* =========================
+   SKILLS
+========================= */
+
+.skills{
+    margin-top:50px;
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:12px;
+}
+
+.skill{
+    min-height:230px;
+    padding:25px 20px;
+    border:1px solid var(--line);
+    background:var(--card);
+    border-radius:18px;
+    position:relative;
+    overflow:hidden;
+    transition:.4s;
+}
+
+.skill:hover{
+    transform:translateY(-10px);
+    border-color:rgba(99,255,159,.35);
+}
+
+.skill-number{
+    color:var(--green);
+    font:10px "Space Mono",monospace;
+}
+
+.skill-icon{
+    font-size:35px;
+    margin:35px 0 22px;
+}
+
+.skill h3{
+    font-size:15px;
+    margin-bottom:10px;
+}
+
+.skill p{
+    color:#778392;
+    font-size:11px;
+    line-height:1.7;
+}
+
+/* =========================
+   PROJECTS
+========================= */
+
+.project-grid{
+    margin-top:50px;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+}
+
+.project{
+    position:relative;
+    min-height:330px;
+    padding:32px;
+    border:1px solid var(--line);
+    border-radius:22px;
+    overflow:hidden;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(15,22,31,.9),
+            rgba(5,8,12,.9)
+        );
+
+    transition:.4s;
+}
+
+.project:hover{
+    transform:translateY(-9px);
+    border-color:rgba(83,220,255,.35);
+}
+
+.project::before{
+    content:"";
+    position:absolute;
+    width:250px;
+    height:250px;
+    right:-120px;
+    bottom:-130px;
+    background:var(--cyan);
+    filter:blur(90px);
+    opacity:.06;
+    transition:.5s;
+}
+
+.project:hover::before{
+    opacity:.15;
+}
+
+.project-top{
+    display:flex;
+    justify-content:space-between;
+}
+
+.project-no{
+    font:11px "Space Mono",monospace;
+    color:var(--green);
+}
+
+.project-arrow{
+    font-size:20px;
+    color:#64717f;
+    transition:.3s;
+}
+
+.project:hover .project-arrow{
+    color:var(--green);
+    transform:translate(5px,-5px);
+}
+
+.project h3{
+    margin-top:50px;
+    font-size:28px;
+}
+
+.project p{
+    color:#7f8a98;
+    line-height:1.7;
+    font-size:13px;
+    max-width:500px;
+    margin-top:12px;
+}
+
+.tags{
+    display:flex;
+    gap:6px;
+    flex-wrap:wrap;
+    margin-top:25px;
+}
+
+.tag{
+    border:1px solid var(--line);
+    padding:6px 9px;
+    border-radius:6px;
+    color:#9da7b3;
+    font:9px "Space Mono",monospace;
+}
+
+.open{
+    display:inline-block;
+    margin-top:24px;
+    color:var(--green);
+    font-size:11px;
+    font-weight:800;
+    letter-spacing:1px;
+}
+
+/* =========================
+   TASK DASHBOARD
+========================= */
+
+.task-tools{
+    margin-top:40px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:7px;
+}
+
+.filter{
+    padding:9px 14px;
+    border:1px solid var(--line);
+    border-radius:8px;
+    background:rgba(255,255,255,.025);
+    color:#7c8795;
+    font-size:10px;
+    font-weight:800;
+    cursor:pointer;
+    transition:.25s;
+}
+
+.filter:hover,
+.filter.active{
+    background:var(--green);
+    color:#031007;
+    border-color:var(--green);
+}
+
+.tasks{
+    margin-top:25px;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:14px;
+}
+
+.task-box{
+    border:1px solid var(--line);
+    background:var(--card);
+    border-radius:18px;
+    padding:25px;
+}
+
+.task-box h3{
+    display:flex;
+    align-items:center;
+    gap:9px;
+    font-size:14px;
+    margin-bottom:15px;
+}
+
+.dot{
+    width:7px;
+    height:7px;
+    border-radius:50%;
+    background:var(--green);
+    box-shadow:0 0 10px var(--green);
+}
+
+.task{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:15px;
+
+    padding:13px;
+    margin-top:7px;
+
+    border:1px solid transparent;
+    background:rgba(255,255,255,.025);
+    border-radius:9px;
+
+    color:#a8b1bd;
+    font-size:11px;
+    transition:.25s;
+}
+
+.task:hover{
+    border-color:rgba(99,255,159,.2);
+    transform:translateX(4px);
+}
+
+.task span:last-child{
+    color:var(--green);
+    font-size:15px;
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact{
+    position:relative;
+    overflow:hidden;
+
+    padding:70px;
+
+    border:1px solid rgba(99,255,159,.16);
+    border-radius:28px;
+
+    background:
+        radial-gradient(
+            circle at 90% 0%,
+            rgba(99,255,159,.1),
+            transparent 35%
+        ),
+        rgba(12,17,24,.75);
+}
+
+.contact h2{
+    font-size:clamp(50px,8vw,100px);
+    line-height:.85;
+    letter-spacing:-6px;
+}
+
+.contact h2 span{
+    color:var(--green);
+}
+
+.contact p{
+    max-width:650px;
+    color:#7e8997;
+    line-height:1.8;
+    margin:25px 0 30px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    max-width:1250px;
+    margin:auto;
+    padding:35px 25px 50px;
+    border-top:1px solid var(--line);
+
+    display:flex;
+    justify-content:space-between;
+
+    color:#697583;
+    font-size:10px;
+}
+
+footer span{
+    color:var(--green);
+}
+
+/* =========================
+   REVEAL
+========================= */
+
+.reveal{
+    opacity:0;
+    transform:translateY(35px);
+    transition:
+        opacity .8s ease,
+        transform .8s ease;
+}
+
+.reveal.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:1050px){
+
+    .hero{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+
+    .hero-desc{
+        margin-left:auto;
+        margin-right:auto;
+    }
+
+    .hero-buttons{
+        justify-content:center;
+    }
+
+    .profile{
+        width:350px;
+        max-width:90%;
+    }
+
+    .about{
+        grid-template-columns:1fr;
+    }
+
+    .skills{
+        grid-template-columns:repeat(3,1fr);
+    }
+}
+
+@media(max-width:700px){
+
+    .nav{
+        height:68px;
+    }
+
+    .menu{
+        display:block;
+    }
+
+    .links{
+        position:absolute;
+        left:15px;
+        right:15px;
+        top:68px;
+
+        display:flex;
+        flex-direction:column;
+
+        padding:10px;
+
+        background:rgba(3,5,7,.96);
+        backdrop-filter:blur(20px);
+
+        border:1px solid var(--line);
+        border-radius:15px;
+
+        opacity:0;
+        visibility:hidden;
+        transform:translateY(-10px);
+        transition:.25s;
+    }
+
+    .links.open{
+        opacity:1;
+        visibility:visible;
+        transform:translateY(0);
+    }
+
+    .links a{
+        display:block;
+        padding:13px;
+    }
+
+    .hero{
+        padding:120px 20px 80px;
+    }
+
+    .hero h1{
+        font-size:clamp(55px,17vw,90px);
+        letter-spacing:-6px;
+    }
+
+    .hero-desc{
+        font-size:14px;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+    }
+
+    .btn{
+        width:100%;
+    }
+
+    section{
+        padding:90px 20px;
+    }
+
+    .title{
+        font-size:48px;
+    }
+
+    .skills{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .project-grid,
+    .tasks{
+        grid-template-columns:1fr;
+    }
+
+    .contact{
+        padding:40px 28px;
+    }
+
+    .contact h2{
+        font-size:55px;
+        letter-spacing:-4px;
+    }
+
+    footer{
+        flex-direction:column;
+        gap:10px;
+        text-align:center;
+    }
+}
+
+@media(max-width:430px){
+
+    .skills{
+        grid-template-columns:1fr;
+    }
+
+    .profile{
+        width:290px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- LOADER -->
+<div class="loader" id="loader">
+    <div class="loader-logo">
+        DEVIA<span>_</span>
+    </div>
+
+    <div class="loader-bar">
+        <div></div>
+    </div>
+
+    <div class="loader-text">
+        INITIALIZING PORTFOLIO...
+    </div>
+</div>
+
+<!-- CURSOR -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- BACKGROUND -->
+<div class="grid"></div>
+<div class="glow one"></div>
+<div class="glow two"></div>
+<div class="glow three"></div>
+
+<!-- NAVBAR -->
+<nav id="nav">
+
+    <div class="nav">
+
+        <a href="#home" class="logo">
+            DEVIA<span>_</span>
+        </a>
+
+        <button class="menu" id="menu">
+            ☰
+        </button>
+
+        <ul class="links" id="links">
+
+           <li><a href="#home">HOME</a></li>
+           <li><a href="#about">ABOUT</a></li>
+           <li><a href="#skills">SKILLS</a></li>
+           <li><a href="#projects">PROJECTS</a></li>
+           <li><a href="#tasks">TUGAS</a></li>
+           <li><a href="certifications.html">CERTIFICATIONS</a></li>
+           <li><a href="#contact">CONTACT</a></li>
+
+        </ul>
+
+    </div>
+
+</nav>
+
+
+<!-- HERO -->
+<header class="hero" id="home">
+
+    <div class="hero-content reveal">
+
+        <div class="command">
+            <span>devia@portfolio</span>:~$ ./start.sh
+        </div>
+
+        <h1>
+            HELLO<br>
+            I'M <span class="green">DEVIA.</span>
+        </h1>
+
+        <p class="hero-desc">
+            Student, programmer, and networking enthusiast
+            who loves turning ideas into projects, learning
+            new technology, and creating something useful.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#projects" class="btn main">
+                VIEW PROJECTS ↗
+            </a>
+
+            <a href="#tasks" class="btn dark">
+                EXPLORE MY WORK
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="profile reveal">
+
+        <div class="photo-box" id="photoBox">
+
+            <img
+                src="foto-profil.jpg"
+                alt="Devia Anggraini"
+                onerror="this.style.opacity='.2'"
+            >
+
+            <div class="scan"></div>
+
+            <div class="profile-label">
+
+                <small>// USER_PROFILE</small>
+
+                <h3>
+                    Devia Anggraini
+                </h3>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- ABOUT -->
+<section id="about">
+
+    <div class="about">
+
+        <div class="reveal">
+
+            <div class="label">
+                01 / ABOUT ME
+            </div>
+
+            <h2 class="title">
+                MORE THAN<br>
+                JUST <span>CODE.</span>
+            </h2>
+
+            <p class="desc">
+                Portfolio ini merupakan dokumentasi perjalanan
+                saya dalam belajar teknologi, networking,
+                programming, keamanan jaringan, dan berbagai
+                project kreatif.
+            </p>
+
+        </div>
+
+
+        <div class="about-card reveal">
+
+            <p>
+                Saya adalah seorang pelajar yang memiliki
+                ketertarikan pada dunia teknologi, programming,
+                networking, network security, dan pembuatan
+                berbagai project digital.
+            </p>
+
+            <p>
+                Saya menggunakan e-portfolio ini untuk
+                mendokumentasikan proses belajar, project,
+                tugas, pengalaman, serta hasil eksplorasi
+                yang saya kerjakan.
+            </p>
+
+            <p>
+                Di luar teknologi, saya juga menyukai kegiatan
+                kreatif seperti menggambar dan fotografi.
+            </p>
+
+            <div class="code">
+
+                <div>
+                    <span class="g">const</span>
+                    <span class="c">devia</span> = {
+                </div>
+
+                <div>
+                    &nbsp;&nbsp;role:
+                    <span class="p">"Student"</span>,
+                </div>
+
+                <div>
+                    &nbsp;&nbsp;focus:
+                    <span class="p">"Technology"</span>,
+                </div>
+
+                <div>
+                    &nbsp;&nbsp;interest:
+                    <span class="p">"Networking"</span>,
+                </div>
+
+                <div>
+                    &nbsp;&nbsp;creative:
+                    <span class="p">"Art"</span>
+                </div>
+
+                <div>};</div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS -->
+<section id="skills">
+
+    <div class="reveal">
+
+        <div class="label">
+            02 / SKILLS
+        </div>
+
+        <h2 class="title">
+            WHAT I <span>LEARN.</span>
+        </h2>
+
+        <p class="desc">
+            Beberapa bidang yang sedang dan pernah saya
+            pelajari selama mengembangkan kemampuan.
+        </p>
+
+    </div>
+
+
+    <div class="skills">
+
+        <div class="skill reveal">
+            <div class="skill-number">01</div>
+            <div class="skill-icon">&lt;/&gt;</div>
+            <h3>Web Development</h3>
+            <p>
+                HTML, CSS, JavaScript dan pembuatan
+                website sederhana.
+            </p>
+        </div>
+
+
+        <div class="skill reveal">
+            <div class="skill-number">02</div>
+            <div class="skill-icon">◈</div>
+            <h3>Cisco</h3>
+            <p>
+                Routing dan konfigurasi jaringan
+                menggunakan perangkat Cisco.
+            </p>
+        </div>
+
+
+        <div class="skill reveal">
+            <div class="skill-number">03</div>
+            <div class="skill-icon">◎</div>
+            <h3>Networking</h3>
+            <p>
+                BGP, VLAN, TCP/IP dan konsep dasar
+                jaringan komputer.
+            </p>
+        </div>
+
+
+        <div class="skill reveal">
+            <div class="skill-number">04</div>
+            <div class="skill-icon">▣</div>
+            <h3>Virtual Machine</h3>
+            <p>
+                Virtualisasi dan dasar administrasi
+                sistem menggunakan VM.
+            </p>
+        </div>
+
+
+        <div class="skill reveal">
+            <div class="skill-number">05</div>
+            <div class="skill-icon">✦</div>
+            <h3>Drawing</h3>
+            <p>
+                Traditional art dan kegiatan kreatif
+                sebagai salah satu hobi.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS -->
+<section id="projects">
+
+    <div class="reveal">
+
+        <div class="label">
+            03 / PROJECTS
+        </div>
+
+        <h2 class="title">
+            THINGS I <span>BUILD.</span>
+        </h2>
+
+        <p class="desc">
+            Beberapa project yang pernah saya buat sebagai
+            bagian dari proses belajar dan eksplorasi.
+        </p>
+
+    </div>
+
+
+    <div class="project-grid">
+
+
+        <article class="project reveal">
+
+            <div class="project-top">
+                <span class="project-no">PROJECT_01</span>
+                <span class="project-arrow">↗</span>
+            </div>
+
+            <h3>
+                Spider-Man Gesture
+            </h3>
+
+            <p>
+                Project computer vision menggunakan Python,
+                MediaPipe dan OpenCV untuk mendeteksi gesture
+                tangan dan menghasilkan efek jaring Spider-Man.
+            </p>
+
+            <div class="tags">
+                <span class="tag">PYTHON</span>
+                <span class="tag">MEDIAPIPE</span>
+                <span class="tag">OPENCV</span>
+            </div>
+
+            <a
+                href="spiderman.html"
+                target="_blank"
+                class="open"
+            >
+                OPEN PROJECT →
+            </a>
+
+        </article>
+
+
+        <article class="project reveal">
+
+            <div class="project-top">
+                <span class="project-no">PROJECT_02</span>
+                <span class="project-arrow">↗</span>
+            </div>
+
+            <h3>
+                Cisco BGP Lab
+            </h3>
+
+            <p>
+                Praktik konfigurasi jaringan Cisco menggunakan
+                BGP untuk mempelajari routing antar jaringan.
+            </p>
+
+            <div class="tags">
+                <span class="tag">CISCO</span>
+                <span class="tag">BGP</span>
+                <span class="tag">NETWORKING</span>
+            </div>
+
+            <a
+                href="https://drive.google.com/file/d/1BHR3utYmcujvFZZ_FgQJo3K-5HiXB_yc/view?usp=drive_link"
+                target="_blank"
+                class="open"
+            >
+                OPEN PROJECT →
+            </a>
+
+        </article>
+
+
+        <article class="project reveal">
+
+            <div class="project-top">
+                <span class="project-no">PROJECT_03</span>
+                <span class="project-arrow">↗</span>
+            </div>
+
+            <h3>
+                Personal Portfolio
+            </h3>
+
+            <p>
+                Website portfolio pribadi untuk menampilkan
+                profil, skill, project, tugas dan dokumentasi
+                pembelajaran.
+            </p>
+
+            <div class="tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JAVASCRIPT</span>
+            </div>
+
+            <a href="#home" class="open">
+                CURRENT WEBSITE →
+            </a>
+
+        </article>
+
+
+        <article class="project reveal">
+
+            <div class="project-top">
+                <span class="project-no">PROJECT_04</span>
+                <span class="project-arrow">↗</span>
+            </div>
+
+            <h3>
+                Blur Gesture
+            </h3>
+
+            <p>
+                Project menggunakan Python, MediaPipe dan
+                OpenCV untuk mendeteksi gesture dan memberikan
+                efek blur pada wajah.
+            </p>
+
+            <div class="tags">
+                <span class="tag">PYTHON</span>
+                <span class="tag">MEDIAPIPE</span>
+                <span class="tag">OPENCV</span>
+            </div>
+
+            <a
+                href="blur.html"
+                target="_blank"
+                class="open"
+            >
+                OPEN PROJECT →
+            </a>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- TASKS -->
+<section id="tasks">
+
+    <div class="reveal">
+
+        <div class="label">
+            04 / ASSIGNMENTS
+        </div>
+
+        <h2 class="title">
+            MY <span>WORK.</span>
+        </h2>
+
+        <p class="desc">
+            Dokumentasi tugas dan praktik selama proses
+            pembelajaran.
+        </p>
+
+    </div>
+
+
+    <div class="task-tools reveal">
+
+        <button class="filter active" data-filter="all">
+            ALL
+        </button>
+
+        <button class="filter" data-filter="asj">
+            ASJ
+        </button>
+
+        <button class="filter" data-filter="security">
+            SECURITY
+        </button>
+
+        <button class="filter" data-filter="jawa">
+            JAWA
+        </button>
+
+        <button class="filter" data-filter="english">
+            ENGLISH
+        </button>
+
+        <button class="filter" data-filter="ppkn">
+            PPKN
+        </button>
+
+        <button class="filter" data-filter="tjkn">
+            TJKN
+        </button>
+
+        <button class="filter" data-filter="jepang">
+            JEPANG
+        </button>
+
+
+    </div>
+
+
+    <div class="tasks">
+
+
+        <!-- ASJ -->
+
+        <div class="task-box reveal" data-category="asj">
+
+            <h3>
+                <span class="dot"></span>
+                ASJ
+            </h3>
+
+            <a class="task" target="_blank"
+                href="https://drive.google.com/file/d/1-epSekyRxg5PPL3XKO1QJaEGF1DDBIMC/view?usp=drive_link">
+                Infografis Topologi
+                <span>↗</span>
+            </a>
+
+            <a class="task" target="_blank"
+                href="https://drive.google.com/file/d/1hhdMU86Po_J3caLDyX77I1nChOK1x_Mz/view?usp=drive_link">
+                Praktik ASJ Topologi VLSM A
+                <span>↗</span>
+            </a>
+
+            <a class="task" target="_blank"
+                href="https://drive.google.com/file/d/1fOoe7VtQPUj_qy_m8WuD9ehMEOeEImbl/view?usp=drive_link">
+                Praktik ASJ Topologi VLSM B
+                <span>↗</span>
+            </a>
+
+            <a class="task" target="_blank"
+                href="https://drive.google.com/file/d/1n7q4phJWhOgqbdHEYps2EHsJeD8QitS_/view?usp=drive_link">
+                Konfigurasi Router BGP
+                <span>↗</span>
+            </a>
+
+            <a class="task" target="_blank"
+                href="https://drive.google.com/file/d/1UPj5RFpOpkSvxLblR1Ay-zOdU9yelWdw/view?usp=drive_link">
+                Post Test Router BGP
+                <span>↗</span>
+            </a>
+
+            <a class="task" target="_blank"
+                href="https://drive.google.com/file/d/1BgMTaZduUJhQyo5Uv_gvTCVifmIdDTsM/view?usp=drive_linkk">
+                Konfigurasi Infrastruktur Jaringan Cisco
+                <span>↗</span>
+            </a>
+
+            <a class="task" target="_blank"
+                href="https://drive.google.com/file/d/1n0n4vBpjsNnNscE6nZ_kZS6jm8nvc1SU/view?usp=drive_link">
+                LKPD Konfigurasi Infrastruktur Jaringan Cisco
+                <span>↗</span>
+            </a>
+
+        </div>
+
+
+        <!-- SECURITY -->
+
+        <div class="task-box reveal" data-category="security">
+
+            <h3>
+                <span class="dot"></span>
+                KEAMANAN JARINGAN
+            </h3>
+
+            <a class="task" target="_blank"
+                href="https://docs.google.com/document/d/1dvm75GDPy4GBzkaNo9fCnaYeod-t0K5E/edit?usp=drive_link&ouid=107063737486953188405&rtpof=true&sd=true">
+                Laporan Praktik OSINT
+                <span>↗</span>
+            </a>
+
+            <a class="task" target="_blank"
+                href="https://drive.google.com/file/d/1RYZTwcFjnpbRsshrNnY6eC331KC0501X/view?usp=drive_link">
+                Video Praktik OSINT
+                <span>↗</span>
+            </a>
+
+            <a class="task" target="_blank"
+                href="https://drive.google.com/file/d/1yLuBDXJ9l1LCCM8ZKKI66z7lVOwVhTp3/view?usp=drive_link">
+                Laporan Praktik Nilai HASH
+                <span>↗</span>
+            </a>
+
+            <a class="task" target="_blank"
+                href="https://drive.google.com/file/d/1-1vuHJOmgPzk92IcnsNWmFCjgBr-9bOU/view?usp=drive_link">
+                Video Praktik Mencari Nilai HASH
+                <span>↗</span>
+            </a>
+
+             <a class="task" target="_blank"
+                href="https://drive.google.com/file/d/1geIXBGlka0eDjs_CcATKgtLMAD5-VwIO/view?usp=drive_link">
+                LKPD pengamanan akun dan akses SSH
+                <span>↗</span>
+            </a>
+
+            <a class="task" target="_blank"
+                href="https://youtu.be/Wb2OreE70rY/view?usp=youtube_link">
+                video Praktek Pengamanan Akun dan Akses SSH
+                <span>↗</span>
+            </a>  
+
+            <a class="task" target="_blank"
+                href="https://drive.google.com/file/d/1fTwaMNfrPLADDctd5_mQJCc0UF3D4YXk/view?usp=drive_link">
+                LKPD Suricata
+                <span>↗</span>
+            </a>  
+
+              <a class="task" target="_blank"
+                href="https://youtu.be/gLB8V9Ejr6c">
+                Video Suricata
+                <span>↗</span>
+            </a>  
+
+
+        </div>
+
+
+        <!-- JAWA -->
+
+        <div class="task-box reveal" data-category="jawa">
+
+            <h3>
+                <span class="dot"></span>
+                BAHASA JAWA
+            </h3>
+
+            <a class="task" target="_blank"
+                href="https://drive.google.com/file/d/1TbtIV7iZxg8Q0wNrakXJty9kuZBtvTCp/view?usp=drive_link">
+                Video AI
+                <span>↗</span>
+            </a>
+            <a class="task" target="_blank"
+                href="https://drive.google.com/file/d/1NYqWZdCTTV8tf-uGwJYr5d9w-3KFHPoJ/view?usp=drive_link">
+                Infografis Aksara Jawa
+                <span>↗</span>
+            </a>
+            <a class="task" target="_blank"
+                href="https://drive.google.com/file/d/1IbixgtmTCu0Dlh80oLUwUkorAK-4Cq3z/view?usp=drive_link">
+                PPT Artikel Bahasa Jawa
+                <span>↗</span>
+            </a>
+            <a class="task" target="_blank"
+                href="https://drive.google.com/file/d/1c6hfGZhZnRc0o3f1zfddc9K8ExVI8mlB/view?usp=drive_link">
+                Video Pranatacara
+                <span>↗</span>
+            </a>
+            
+        </div>
+        
+
+          <!-- ENGLISH -->
+
+        <div class="task-box reveal" data-category="english">
+
+            <h3>
+                <span class="dot"></span>
+                BAHASA INGGRIS
+            </h3>
+
+            <a class="task" target="_blank"
+                href="https://drive.google.com/file/d/1Jaz0hVzJLLgHmEN7xJXfASYBsX6YHyIR/view?usp=drive_link">
+                LK 1 Application and CV
+                <span>↗</span>
+            </a>
+
+            <a class="task" target="_blank"
+                href="https://drive.google.com/drive/folders/1Otn7j9fW0SX71Pa_3De8lNUvWUVmcqc4?usp=drive_link">
+                LK 2 Application and CV
+                <span>↗</span>
+            </a>
+
+        </div>
+
+        <!-- PPKN -->
+
+        <div class="task-box reveal" data-category="ppkn">
+
+            <h3>
+                <span class="dot"></span>
+                PENDIDIKAN PANCASILA
+            </h3>
+
+            <a class="task" target="_blank"
+                href="https://pendidikan-pancasila-ten.vercel.app/">
+                Penerapan Pancasila Dalam Kehidupan Sehari hari
+                <span>↗</span>
+            </a>
+
+
+            <a class="task" target="_blank"
+                href="https://youtu.be/BK2o04wh1Lw?si=MOwh9doNr1LINQCJ">
+                Video Kampanya Anti Pelanggaran HAM
+                <span>↗</span>
+            </a>
+
+        
+
+        </div>
+
+
+
+        <!-- TJKN -->
+
+        <div class="task-box reveal" data-category="tjkn">
+
+            <h3>
+                <span class="dot"></span>
+                TJKN
+            </h3>
+
+            <a class="task" target="_blank"
+                href="https://drive.google.com/file/d/1PQu5DRtmluxLHnNHs6X6n_m3PDq3ZKnE/view?usp=drive_link">
+                LKPD Crimping Kabel dengan konektor RJ45
+                <span>↗</span>
+            </a>
+
+            <a class="task" target="_blank"
+                href="https://youtu.be/gjaoHKZpzkw?feature=shared">
+                Video Crimping Kabel dengan konektor RJ45
+                <span>↗</span>
+            </a>
+
+            <a class="task" target="_blank"
+                href="https://youtu.be/acDLo6DLcyY?si=SBSEat_txpL5SDEo">
+                Video Praktikum Tangga Teleskopik
+                <span>↗</span>
+            </a>
+            
+            <a class="task" target="_blank"
+                href="https://drive.google.com/file/d/1tj_L1uEd0vaI5fR8vQjt47mptV6YUY_O/view?usp=drive_link">
+                Laporan Praktikum Tangga Teleskopik
+                <span>↗</span>
+            </a>
+            
+        </div>
+
+
+    <!-- JEPANG -->
+
+        <div class="task-box reveal" data-category="jepang">
+
+            <h3>
+                <span class="dot"></span>
+                BAHASA JEPANG
+            </h3>
+
+            <a class="task" target="_blank"
+                href="https://drive.google.com/file/d/1ZD4AFy6xcDRuaMWZnBQYVWnBstFnGBx3/view?usp=drive_link">
+               Perkenalan Dalam Bahasa Jepang
+                <span>↗</span>
+            </a>
+
+            <a class="task" target="_blank"
+                href="https://drive.google.com/file/d/1apxxa2jUV7rv3GMQr3x63aZ7CDi48zGr/view?usp=drive_link">
+               Ketrampilan Menulis
+                <span>↗</span>
+            </a>
+
+        </div>
+        
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact">
+
+    <div class="contact reveal">
+
+        <div class="label">
+            05 / CONTACT
+        </div>
+
+        <h2>
+            LET'S<br>
+            <span>CONNECT.</span>
+        </h2>
+
+        <p>
+            Terima kasih sudah mengunjungi portfolio saya.
+            Untuk melihat aktivitas dan mengenal saya lebih
+            jauh, silakan kunjungi Instagram dan linkedin saya.
+        </p>
+
+        <a
+            href="https://www.instagram.com/lignefora?igsh=d2VscXlvMHRhNWRq&igsi=d2VscXlvMHRhNWRq"
+            target="_blank"
+            class="btn main"
+        >
+            INSTAGRAM ↗
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <div>
+        © <span id="year"></span> DEVIA ANGGRAINI
+    </div>
+
+    <div>
+        DESIGNED & BUILT WITH
+        <span>HTML / CSS / JS</span>
+    </div>
+
+</footer>
+
+
 <script>
-(()=>{const nav=document.getElementById('nav'),menu=document.getElementById('menu');menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',open);menu.textContent=open?'×':'☰'});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.textContent='☰'}));const els=document.querySelectorAll('.reveal');if('IntersectionObserver'in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.12});els.forEach(el=>io.observe(el))}else els.forEach(el=>el.classList.add('visible'));document.getElementById('year').textContent=new Date().getFullYear()})();
-</script></body></html>
+
+/* =========================
+   LOADING
+========================= */
+
+window.addEventListener("load",()=>{
+
+    setTimeout(()=>{
+
+        document
+            .getElementById("loader")
+            .classList.add("hide");
+
+    },2200);
+
+});
+
+
+/* =========================
+   YEAR
+========================= */
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+const nav =
+    document.getElementById("nav");
+
+window.addEventListener("scroll",()=>{
+
+    if(window.scrollY > 50){
+
+        nav.classList.add("scrolled");
+
+    }else{
+
+        nav.classList.remove("scrolled");
+
+    }
+
+});
+
+
+/* =========================
+   MOBILE MENU
+========================= */
+
+const menu =
+    document.getElementById("menu");
+
+const links =
+    document.getElementById("links");
+
+menu.addEventListener("click",()=>{
+
+    links.classList.toggle("open");
+
+    menu.textContent =
+        links.classList.contains("open")
+        ? "×"
+        : "☰";
+
+});
+
+
+document
+.querySelectorAll(".links a")
+.forEach(a=>{
+
+    a.addEventListener("click",()=>{
+
+        links.classList.remove("open");
+        menu.textContent="☰";
+
+    });
+
+});
+
+
+/* =========================
+   SCROLL REVEAL
+========================= */
+
+const observer =
+    new IntersectionObserver(
+        entries=>{
+
+            entries.forEach(entry=>{
+
+                if(entry.isIntersecting){
+
+                    entry.target
+                        .classList
+                        .add("show");
+
+                    observer.unobserve(
+                        entry.target
+                    );
+
+                }
+
+            });
+
+        },
+        {
+            threshold:.12
+        }
+    );
+
+
+document
+.querySelectorAll(".reveal")
+.forEach(el=>{
+
+    observer.observe(el);
+
+});
+
+
+/* =========================
+   ACTIVE NAV
+========================= */
+
+const sections =
+    document.querySelectorAll(
+        "header[id],section[id]"
+    );
+
+const navLinks =
+    document.querySelectorAll(
+        ".links a"
+    );
+
+window.addEventListener("scroll",()=>{
+
+    let current="home";
+
+    sections.forEach(section=>{
+
+        const top =
+            section.offsetTop - 220;
+
+        if(window.scrollY >= top){
+
+            current =
+                section.id;
+
+        }
+
+    });
+
+    navLinks.forEach(link=>{
+
+        link.classList.remove("active");
+
+        if(
+            link.getAttribute("href")
+            === "#" + current
+        ){
+
+            link.classList.add("active");
+
+        }
+
+    });
+
+});
+
+
+/* =========================
+   TASK FILTER
+========================= */
+
+const filters =
+    document.querySelectorAll(".filter");
+
+const taskBoxes =
+    document.querySelectorAll(".task-box");
+
+
+filters.forEach(filter=>{
+
+    filter.addEventListener("click",()=>{
+
+        filters.forEach(f =>
+            f.classList.remove("active")
+        );
+
+        filter.classList.add("active");
+
+        const value =
+            filter.dataset.filter;
+
+        taskBoxes.forEach(box=>{
+
+            if(
+                value === "all" ||
+                box.dataset.category === value
+            ){
+
+                box.style.display="block";
+
+            }else{
+
+                box.style.display="none";
+
+            }
+
+        });
+
+    });
+
+});
+
+
+/* =========================
+   CUSTOM CURSOR
+========================= */
+
+const cursor =
+    document.getElementById("cursor");
+
+const ring =
+    document.getElementById("cursorRing");
+
+document.addEventListener("mousemove",e=>{
+
+    cursor.style.left =
+        e.clientX+"px";
+
+    cursor.style.top =
+        e.clientY+"px";
+
+    ring.style.left =
+        e.clientX+"px";
+
+    ring.style.top =
+        e.clientY+"px";
+
+});
+
+
+/* =========================
+   PROFILE 3D
+========================= */
+
+const photo =
+    document.getElementById("photoBox");
+
+if(window.innerWidth > 700){
+
+    photo.addEventListener(
+        "mousemove",
+        e=>{
+
+            const rect =
+                photo.getBoundingClientRect();
+
+            const x =
+                e.clientX - rect.left;
+
+            const y =
+                e.clientY - rect.top;
+
+            const rotateX =
+                ((y / rect.height)-.5)*-8;
+
+            const rotateY =
+                ((x / rect.width)-.5)*8;
+
+            photo.style.transform =
+                `perspective(900px)
+                 rotateX(${rotateX}deg)
+                 rotateY(${rotateY}deg)`;
+
+        }
+    );
+
+
+    photo.addEventListener(
+        "mouseleave",
+        ()=>{
+
+            photo.style.transform =
+                "perspective(900px) rotateX(0) rotateY(0)";
+
+        }
+    );
+
+}
+
+</script>
+
+</body>
+</html>
