@@ -1,1 +1,1872 @@
 
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090e17">
+<meta name="description" content="Internship portfolio and documentation of Devia Anggraini at DISKOMINFO Jepara.">
+<title>Devia Anggraini — Internship Journal</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+/* =================================
+   01. DESIGN SYSTEM
+================================= */
+
+:root {
+  --bg: #090e17;
+  --bg-soft: #0d1420;
+  --surface: #111a28;
+  --surface-hover: #172335;
+  --border: rgba(255,255,255,.085);
+  --text: #f2f5f7;
+  --muted: #8997a9;
+  --accent: #78e3bd;
+  --accent-dark: #163e35;
+  --white: #ffffff;
+  --radius: 18px;
+  --container: 1160px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+body.no-scroll {
+  overflow: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  background: var(--accent);
+  color: #08130f;
+}
+
+.container {
+  width: min(var(--container), calc(100% - 48px));
+  margin-inline: auto;
+}
+
+.mono {
+  font-family: 'DM Mono', monospace;
+}
+
+.accent {
+  color: var(--accent);
+}
+
+/* =================================
+   02. NAVIGATION
+================================= */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: rgba(9,14,23,.82);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-inner {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.brand {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 800;
+  font-size: 19px;
+  letter-spacing: -1px;
+}
+
+.brand span {
+  color: var(--accent);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+}
+
+.nav-links a {
+  color: var(--muted);
+  font-size: 12px;
+  transition: .25s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--accent);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.lang-btn {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 30px;
+  padding: 8px 13px;
+  font-size: 11px;
+  transition: .25s;
+}
+
+.lang-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.portfolio-link {
+  background: var(--accent);
+  color: #07140f;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  transition: .25s;
+}
+
+.portfolio-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 25px rgba(120,227,189,.15);
+}
+
+.menu-btn {
+  display: none;
+  color: var(--text);
+  background: none;
+  border: 0;
+  font-size: 24px;
+}
+
+/* =================================
+   03. HERO
+================================= */
+
+.hero {
+  min-height: 750px;
+  display: flex;
+  align-items: center;
+  padding: 145px 0 85px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 650px;
+  height: 650px;
+  border-radius: 50%;
+  background: rgba(65,175,137,.075);
+  filter: blur(110px);
+  right: -220px;
+  top: 40px;
+  pointer-events: none;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  align-items: center;
+  gap: 65px;
+  position: relative;
+  z-index: 1;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--accent);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  background: var(--accent);
+  border-radius: 50%;
+  box-shadow: 0 0 12px var(--accent);
+}
+
+.hero h1 {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(48px, 7vw, 82px);
+  line-height: 1.06;
+  letter-spacing: -5px;
+  margin: 28px 0 22px;
+  font-weight: 800;
+}
+
+.hero h1 span {
+  color: var(--accent);
+}
+
+.hero-description {
+  color: var(--muted);
+  font-size: 14px;
+  max-width: 490px;
+  line-height: 1.9;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+  margin-top: 32px;
+}
+
+.btn-primary,
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 19px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  transition: .3s;
+}
+
+.btn-primary {
+  color: #08140f;
+  background: var(--accent);
+}
+
+.btn-secondary {
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.btn-primary:hover,
+.btn-secondary:hover {
+  transform: translateY(-3px);
+}
+
+.hero-visual {
+  position: relative;
+}
+
+.hero-card {
+  background: linear-gradient(145deg, #172638, #101a27);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 13px;
+  transform: rotate(2deg);
+  box-shadow: 0 35px 90px rgba(0,0,0,.3);
+}
+
+.hero-image {
+  height: 310px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: linear-gradient(135deg,#193a35,#19263b);
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-card-info {
+  padding: 18px 8px 9px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero-card-info strong {
+  font-family: 'Manrope';
+  font-size: 14px;
+}
+
+.hero-card-info small {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.floating-label {
+  position: absolute;
+  bottom: 45px;
+  left: -38px;
+  background: #182a2c;
+  border: 1px solid rgba(120,227,189,.2);
+  padding: 13px 18px;
+  border-radius: 9px;
+  box-shadow: 0 15px 35px rgba(0,0,0,.25);
+}
+
+.floating-label small {
+  color: var(--muted);
+  font-size: 9px;
+  display: block;
+}
+
+.floating-label strong {
+  font-size: 12px;
+  color: var(--accent);
+}
+
+/* =================================
+   04. QUICK INFORMATION
+================================= */
+
+.quick-info {
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-soft);
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+}
+
+.info-item {
+  padding: 27px 20px;
+  border-right: 1px solid var(--border);
+}
+
+.info-item:first-child {
+  padding-left: 0;
+}
+
+.info-item:last-child {
+  border: none;
+}
+
+.info-item small {
+  display: block;
+  color: var(--muted);
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 5px;
+}
+
+.info-item strong {
+  font-family: 'Manrope';
+  font-size: 14px;
+}
+
+/* =================================
+   05. GENERAL SECTIONS
+================================= */
+
+.section {
+  padding: 110px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 30px;
+  margin-bottom: 43px;
+}
+
+.section-number {
+  font-family: 'DM Mono';
+  font-size: 10px;
+  color: var(--accent);
+  letter-spacing: 2px;
+}
+
+.section-title {
+  font-family: 'Manrope';
+  font-size: clamp(30px,4vw,46px);
+  line-height: 1.2;
+  letter-spacing: -2px;
+  margin-top: 12px;
+}
+
+.section-description {
+  color: var(--muted);
+  font-size: 13px;
+  max-width: 380px;
+}
+
+/* =================================
+   06. ABOUT
+================================= */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+}
+
+.about-text {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 2;
+}
+
+.about-text strong {
+  color: var(--text);
+}
+
+.about-facts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 13px;
+}
+
+.fact {
+  padding: 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.fact small {
+  display: block;
+  color: var(--muted);
+  font-size: 10px;
+  margin-bottom: 8px;
+}
+
+.fact strong {
+  font-family: 'Manrope';
+  font-size: 13px;
+}
+
+/* =================================
+   07. ACTIVITIES
+================================= */
+
+.filters {
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+
+.filter-btn {
+  padding: 9px 16px;
+  border: 1px solid var(--border);
+  border-radius: 30px;
+  color: var(--muted);
+  background: transparent;
+  font-size: 10px;
+  transition: .25s;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background: var(--accent);
+  color: #08140f;
+  border-color: var(--accent);
+}
+
+.activity-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 19px;
+}
+
+.activity-card,
+.project-card,
+.gallery-card {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: .35s;
+}
+
+.activity-card:hover,
+.project-card:hover,
+.gallery-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(120,227,189,.4);
+}
+
+.card-image {
+  height: 190px;
+  background: var(--surface-hover);
+  overflow: hidden;
+  position: relative;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: .6s;
+}
+
+.activity-card:hover .card-image img,
+.project-card:hover .card-image img,
+.gallery-card:hover img {
+  transform: scale(1.06);
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.card-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  color: var(--accent);
+  font-family: 'DM Mono';
+  font-size: 9px;
+  margin-bottom: 12px;
+}
+
+.card-content h3 {
+  font-family: 'Manrope';
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+
+.card-content p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.empty-message {
+  display: none;
+  color: var(--muted);
+  padding: 30px;
+  border: 1px dashed var(--border);
+  text-align: center;
+  border-radius: 10px;
+}
+
+/* =================================
+   08. FEATURED PROJECTS
+================================= */
+
+.project-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.project-card .card-image {
+  height: 250px;
+}
+
+.project-card .card-content {
+  padding: 24px;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.project-tags span {
+  font-size: 9px;
+  color: var(--accent);
+  background: var(--accent-dark);
+  padding: 6px 10px;
+  border-radius: 30px;
+}
+
+/* =================================
+   09. WEEKLY REPORTS
+================================= */
+
+.report-list {
+  display: grid;
+  gap: 12px;
+}
+
+.report-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 22px 25px;
+  display: grid;
+  grid-template-columns: 100px 1fr auto;
+  align-items: center;
+  gap: 20px;
+  transition: .25s;
+}
+
+.report-item:hover {
+  border-color: var(--accent);
+  background: var(--surface-hover);
+}
+
+.report-week {
+  font-family: 'DM Mono';
+  font-size: 11px;
+  color: var(--accent);
+}
+
+.report-details h3 {
+  font-family: 'Manrope';
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.report-details p {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.report-arrow {
+  color: var(--accent);
+  font-size: 20px;
+}
+
+/* =================================
+   10. GALLERY
+================================= */
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 14px;
+}
+
+.gallery-card {
+  position: relative;
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  transition: .5s;
+}
+
+.gallery-overlay {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 35px 17px 16px;
+  background: linear-gradient(transparent,rgba(0,0,0,.85));
+  opacity: 0;
+  transition: .3s;
+}
+
+.gallery-card:hover .gallery-overlay {
+  opacity: 1;
+}
+
+.gallery-overlay span {
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* =================================
+   11. LIGHTBOX
+================================= */
+
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: rgba(0,0,0,.93);
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.lightbox.show {
+  display: flex;
+}
+
+.lightbox img {
+  max-height: 85vh;
+  max-width: 90vw;
+  object-fit: contain;
+  border-radius: 7px;
+}
+
+.lightbox-close {
+  position: absolute;
+  right: 35px;
+  top: 25px;
+  color: white;
+  background: none;
+  border: none;
+  font-size: 35px;
+}
+
+/* =================================
+   12. FOOTER
+================================= */
+
+footer {
+  padding: 60px 0 25px;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid var(--border);
+}
+
+.footer-title {
+  font-family: 'Manrope';
+  font-size: 27px;
+  font-weight: 800;
+}
+
+.footer-title span {
+  color: var(--accent);
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 22px;
+  color: var(--muted);
+  font-size: 10px;
+  gap: 15px;
+}
+
+/* =================================
+   13. ANIMATIONS
+================================= */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: opacity .7s ease, transform .7s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@keyframes pulse {
+  50% { opacity: .4; }
+}
+
+.status-dot {
+  animation: pulse 2s infinite;
+}
+
+/* =================================
+   14. RESPONSIVE
+================================= */
+
+@media(max-width: 900px) {
+  .nav-links {
+    gap: 14px;
+  }
+
+  .nav-links a {
+    font-size: 10px;
+  }
+
+  .hero-grid {
+    gap: 35px;
+  }
+
+  .activity-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+}
+
+@media(max-width: 650px) {
+  .container {
+    width: min(100% - 34px, var(--container));
+  }
+
+  .nav-inner {
+    min-height: 68px;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    width: 100%;
+    background: #0d1420;
+    border-bottom: 1px solid var(--border);
+    padding: 20px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .portfolio-link {
+    padding: 9px 11px;
+    font-size: 9px;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 130px 0 75px;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .hero h1 {
+    font-size: 54px;
+    letter-spacing: -3px;
+  }
+
+  .hero-image {
+    height: 260px;
+  }
+
+  .floating-label {
+    left: -5px;
+    bottom: 25px;
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .info-item,
+  .info-item:first-child {
+    border-right: 0;
+    border-bottom: 1px solid var(--border);
+    padding: 17px 0;
+  }
+
+  .info-item:last-child {
+    border-bottom: 0;
+  }
+
+  .section {
+    padding: 75px 0;
+  }
+
+  .section-heading {
+    display: block;
+  }
+
+  .section-description {
+    margin-top: 15px;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .activity-grid,
+  .project-grid,
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card-image {
+    height: 220px;
+  }
+
+  .report-item {
+    grid-template-columns: 1fr auto;
+    gap: 10px;
+    padding: 19px;
+  }
+
+  .report-week {
+    grid-column: 1/-1;
+  }
+
+  .gallery-card img {
+    height: 250px;
+  }
+
+  .gallery-overlay {
+    opacity: 1;
+  }
+
+  .footer-top,
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- =================================
+     NAVIGATION
+================================= -->
+
+<nav class="navbar">
+  <div class="container nav-inner">
+
+    <a href="#home" class="brand">DEVIA<span>.</span></a>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#about" data-i18n="navAbout">About</a>
+      <a href="#activities" data-i18n="navActivities">Activities</a>
+      <a href="#projects" data-i18n="navProjects">Projects</a>
+      <a href="#gallery" data-i18n="navGallery">Gallery</a>
+      <a href="#reports" data-i18n="navReports">Reports</a>
+    </div>
+
+    <div class="nav-actions">
+      <button class="lang-btn" id="langBtn" aria-label="Change language">ID / EN</button>
+
+      <!-- GANTI DENGAN LINK PORTOFOLIO UTAMA -->
+      <a href="https://yourportfolio.com" class="portfolio-link" data-i18n="portfolio">
+        Main Portfolio ↗
+      </a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+
+  </div>
+</nav>
+
+<!-- =================================
+     HERO
+================================= -->
+
+<header class="hero" id="home">
+  <div class="container hero-grid">
+
+    <div class="hero-content reveal">
+
+      <div class="eyebrow">
+        <span class="status-dot"></span>
+        <span data-i18n="heroEyebrow">INTERNSHIP JOURNAL · 2026</span>
+      </div>
+
+      <h1>
+        Learning.<br>
+        Working.<br>
+        <span>Growing.</span>
+      </h1>
+
+      <p class="hero-description" data-i18n="heroDesc">
+        A personal documentation of my professional journey,
+        daily activities, projects, and experiences during my
+        internship at DISKOMINFO Jepara.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#activities" class="btn-primary" data-i18n="explore">
+          Explore My Journey ↗
+        </a>
+
+        <a href="#about" class="btn-secondary" data-i18n="discover">
+          Discover More
+        </a>
+      </div>
+
+    </div>
+
+    <div class="hero-visual reveal">
+
+      <div class="hero-card">
+
+        <div class="hero-image">
+          <!-- GANTI DENGAN FOTO KEGIATAN / FOTO DIRI -->
+          <img src="assets/hero.jpg"
+               alt="Devia internship documentation"
+               onerror="this.style.display='none'">
+        </div>
+
+        <div class="hero-card-info">
+          <div>
+            <strong>Devia Anggraini</strong><br>
+            <small>Internship Student · TJKT</small>
+          </div>
+          <span class="accent mono">2026</span>
+        </div>
+
+      </div>
+
+      <div class="floating-label">
+        <small>INTERNSHIP LOCATION</small>
+        <strong>DISKOMINFO JEPARA</strong>
+      </div>
+
+    </div>
+
+  </div>
+</header>
+
+<!-- =================================
+     QUICK INFORMATION
+================================= -->
+
+<div class="quick-info">
+  <div class="container info-grid">
+
+    <div class="info-item">
+      <small data-i18n="infoOrganization">Organization</small>
+      <strong>DISKOMINFO Jepara</strong>
+    </div>
+
+    <div class="info-item">
+      <small data-i18n="infoEducation">Education</small>
+      <strong>SMKN 3 Jepara · TJKT</strong>
+    </div>
+
+    <div class="info-item">
+      <small data-i18n="infoPeriod">Internship Period</small>
+      <strong id="internshipPeriod">2026 — 2027</strong>
+    </div>
+
+  </div>
+</div>
+
+<!-- =================================
+     ABOUT
+================================= -->
+
+<section class="section" id="about">
+  <div class="container">
+
+    <div class="section-heading reveal">
+      <div>
+        <div class="section-number">01 / ABOUT ME</div>
+        <h2 class="section-title" data-i18n="aboutTitle">
+          Behind The Journey.
+        </h2>
+      </div>
+
+      <p class="section-description" data-i18n="aboutSub">
+        Getting to know my background, internship environment,
+        and professional learning experience.
+      </p>
+    </div>
+
+    <div class="about-grid reveal">
+
+      <div class="about-text" data-i18n="aboutText">
+        Hello! I'm <strong>Devia Anggraini</strong>, a student
+        from SMKN 3 Jepara majoring in Computer and Network
+        Engineering (TJKT).
+
+        <br><br>
+
+        This website is a collection of my experiences during
+        my internship at <strong>DISKOMINFO Jepara</strong>.
+        It documents the tasks I have completed, knowledge I
+        have gained, projects I have worked on, and the
+        professional skills I continue to develop.
+
+        <br><br>
+
+        My goal is to turn every opportunity into a meaningful
+        learning experience.
+      </div>
+
+      <div class="about-facts">
+
+        <div class="fact">
+          <small>FULL NAME</small>
+          <strong>Devia Anggraini</strong>
+        </div>
+
+        <div class="fact">
+          <small>INSTITUTION</small>
+          <strong>DISKOMINFO Jepara</strong>
+        </div>
+
+        <div class="fact">
+          <small>SCHOOL</small>
+          <strong>SMKN 3 Jepara</strong>
+        </div>
+
+        <div class="fact">
+          <small>MAJOR</small>
+          <strong>TJKT</strong>
+        </div>
+
+        <div class="fact">
+          <small>FIELD</small>
+          <strong>Internship</strong>
+        </div>
+
+        <div class="fact">
+          <small>LOCATION</small>
+          <strong>Jepara, Indonesia</strong>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- =================================
+     DAILY ACTIVITIES
+================================= -->
+
+<section class="section" id="activities">
+  <div class="container">
+
+    <div class="section-heading reveal">
+      <div>
+        <div class="section-number">02 / DAILY ACTIVITIES</div>
+        <h2 class="section-title" data-i18n="activityTitle">
+          Everyday Progress.
+        </h2>
+      </div>
+
+      <p class="section-description" data-i18n="activitySub">
+        A closer look at my daily responsibilities and
+        activities throughout the internship.
+      </p>
+    </div>
+
+    <div class="filters reveal" id="activityFilters">
+      <button class="filter-btn active" data-filter="all" data-i18n="filterAll">All Activities</button>
+      <button class="filter-btn" data-filter="content" data-i18n="filterContent">Content</button>
+      <button class="filter-btn" data-filter="administration" data-i18n="filterAdmin">Administration</button>
+      <button class="filter-btn" data-filter="documentation" data-i18n="filterDoc">Documentation</button>
+    </div>
+
+    <div class="activity-grid reveal" id="activityGrid"></div>
+
+    <div class="empty-message" id="emptyMessage">
+      No activities found.
+    </div>
+
+  </div>
+</section>
+
+<!-- =================================
+     FEATURED PROJECTS
+================================= -->
+
+<section class="section" id="projects">
+  <div class="container">
+
+    <div class="section-heading reveal">
+      <div>
+        <div class="section-number">03 / FEATURED PROJECTS</div>
+        <h2 class="section-title" data-i18n="projectTitle">
+          Selected Works.
+        </h2>
+      </div>
+
+      <p class="section-description" data-i18n="projectSub">
+        Selected projects and assignments completed
+        during my internship.
+      </p>
+    </div>
+
+    <div class="project-grid reveal" id="projectGrid"></div>
+
+  </div>
+</section>
+
+<!-- =================================
+     WEEKLY REPORTS
+================================= -->
+
+<section class="section" id="reports">
+  <div class="container">
+
+    <div class="section-heading reveal">
+      <div>
+        <div class="section-number">04 / WEEKLY REPORTS</div>
+        <h2 class="section-title" data-i18n="reportTitle">
+          Weekly Highlights.
+        </h2>
+      </div>
+
+      <p class="section-description" data-i18n="reportSub">
+        A summary of tasks, learning experiences,
+        and accomplishments each week.
+      </p>
+    </div>
+
+    <div class="report-list reveal" id="reportList"></div>
+
+  </div>
+</section>
+
+<!-- =================================
+     PHOTO GALLERY
+================================= -->
+
+<section class="section" id="gallery">
+  <div class="container">
+
+    <div class="section-heading reveal">
+      <div>
+        <div class="section-number">05 / PHOTO GALLERY</div>
+        <h2 class="section-title" data-i18n="galleryTitle">
+          Moments & Memories.
+        </h2>
+      </div>
+
+      <p class="section-description" data-i18n="gallerySub">
+        A visual archive of the moments and experiences
+        that made this journey meaningful.
+      </p>
+    </div>
+
+    <div class="gallery-grid reveal" id="galleryGrid"></div>
+
+  </div>
+</section>
+
+<!-- =================================
+     FOOTER
+================================= -->
+
+<footer>
+  <div class="container">
+
+    <div class="footer-top">
+
+      <div>
+        <div class="footer-title">DEVIA<span>.</span></div>
+        <p style="color:var(--muted);font-size:12px;margin-top:8px"
+           data-i18n="footerDesc">
+          Documenting experiences. Building the future.
+        </p>
+      </div>
+
+      <!-- GANTI DENGAN LINK PORTOFOLIO UTAMA -->
+      <a href="https://yourportfolio.com" class="btn-secondary" data-i18n="backPortfolio">
+        ← Back to Main Portfolio
+      </a>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Devia Anggraini. All rights reserved.</span>
+      <span>Internship Documentation · DISKOMINFO Jepara</span>
+    </div>
+
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+
+<div class="lightbox" id="lightbox" aria-modal="true" role="dialog" aria-label="Photo preview">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close preview">×</button>
+  <img id="lightboxImage" src="" alt="Gallery preview">
+</div>
+
+<!-- =================================
+     JAVASCRIPT
+================================= -->
+
+<script>
+
+/* =================================
+   01. EDIT YOUR CONTENT HERE
+================================= */
+
+/*
+  CARA MENAMBAHKAN FOTO:
+  1. Buat folder bernama assets.
+  2. Masukkan foto ke dalam folder tersebut.
+  3. Gunakan nama file pada properti image.
+
+  Contoh:
+  image: "assets/kegiatan-01.jpg"
+*/
+
+/* DAILY ACTIVITIES */
+
+const activities = [
+  {
+    date: "DAY 01",
+    title: "Introduction to the Workplace",
+    titleID: "Pengenalan Lingkungan Kerja",
+    category: "administration",
+    image: "assets/activity-01.jpg",
+    description: "Getting familiar with the office environment, team members, and workplace procedures.",
+    descriptionID: "Mengenal lingkungan kantor, anggota tim, serta prosedur dan aturan kerja."
+  },
+  {
+    date: "DAY 02",
+    title: "Social Media Content",
+    titleID: "Pembuatan Konten Media Sosial",
+    category: "content",
+    image: "assets/activity-02.jpg",
+    description: "Learning to create informative and engaging content for digital platforms.",
+    descriptionID: "Belajar membuat konten informatif dan menarik untuk platform digital."
+  },
+  {
+    date: "DAY 03",
+    title: "Documentation Activities",
+    titleID: "Kegiatan Dokumentasi",
+    category: "documentation",
+    image: "assets/activity-03.jpg",
+    description: "Capturing and organizing photos and documentation of institutional activities.",
+    descriptionID: "Mengambil dan mengelola foto serta dokumentasi kegiatan instansi."
+  },
+  {
+    date: "DAY 04",
+    title: "Administrative Tasks",
+    titleID: "Pekerjaan Administrasi",
+    category: "administration",
+    image: "assets/activity-04.jpg",
+    description: "Assisting with administrative work and organizing information.",
+    descriptionID: "Membantu pekerjaan administrasi dan mengelola informasi."
+  },
+  {
+    date: "DAY 05",
+    title: "Creative Content Production",
+    titleID: "Produksi Konten Kreatif",
+    category: "content",
+    image: "assets/activity-05.jpg",
+    description: "Developing visual materials for public information and communication.",
+    descriptionID: "Membuat materi visual untuk kebutuhan informasi dan komunikasi publik."
+  },
+  {
+    date: "DAY 06",
+    title: "Activity Documentation",
+    titleID: "Dokumentasi Kegiatan",
+    category: "documentation",
+    image: "assets/activity-06.jpg",
+    description: "Recording activities and arranging documentation for reports.",
+    descriptionID: "Merekam kegiatan dan menyusun dokumentasi untuk laporan."
+  }
+];
+
+/* FEATURED PROJECTS */
+
+const projects = [
+  {
+    number: "PROJECT / 01",
+    title: "Public Information Content",
+    titleID: "Konten Informasi Publik",
+    image: "assets/project-01.jpg",
+    description: "Creating informative visual content to support public communication and digital information.",
+    descriptionID: "Membuat konten visual informatif untuk mendukung komunikasi publik dan penyebaran informasi digital.",
+    tags: ["Content Creation", "Design", "Communication"]
+  },
+  {
+    number: "PROJECT / 02",
+    title: "Emergency Service 112",
+    titleID: "Layanan Darurat 112",
+    image: "assets/project-02.jpg",
+    description: "Supporting public awareness content and documentation related to emergency services in Jepara.",
+    descriptionID: "Mendukung konten sosialisasi dan dokumentasi terkait layanan darurat 112 di Jepara.",
+    tags: ["Public Service", "Documentation", "Media"]
+  },
+  {
+    number: "PROJECT / 03",
+    title: "Digital Documentation",
+    titleID: "Dokumentasi Digital",
+    image: "assets/project-03.jpg",
+    description: "Organizing visual materials and documenting institutional activities.",
+    descriptionID: "Mengelola materi visual dan mendokumentasikan kegiatan instansi.",
+    tags: ["Photography", "Digital Media", "Archive"]
+  },
+  {
+    number: "PROJECT / 04",
+    title: "Monthly Activity Report",
+    titleID: "Laporan Kegiatan Bulanan",
+    image: "assets/project-04.jpg",
+    description: "Preparing and organizing activity summaries and supporting information.",
+    descriptionID: "Menyusun dan mengelola rangkuman kegiatan serta informasi pendukung.",
+    tags: ["Reporting", "Administration", "Analysis"]
+  }
+];
+
+/* WEEKLY REPORTS */
+
+const reports = [
+  {
+    week: "WEEK 01",
+    title: "Orientation & Adaptation",
+    titleID: "Orientasi dan Adaptasi",
+    desc: "Introduction to the workplace, team, and internship responsibilities.",
+    descID: "Pengenalan lingkungan kerja, tim, dan tanggung jawab selama PKL."
+  },
+  {
+    week: "WEEK 02",
+    title: "Learning & Exploration",
+    titleID: "Pembelajaran dan Eksplorasi",
+    desc: "Exploring tasks, learning procedures, and developing new skills.",
+    descID: "Mempelajari tugas, prosedur kerja, dan mengembangkan keterampilan baru."
+  },
+  {
+    week: "WEEK 03",
+    title: "Practical Experience",
+    titleID: "Pengalaman Praktik",
+    desc: "Participating in daily activities and completing assigned tasks.",
+    descID: "Mengikuti kegiatan harian dan menyelesaikan tugas yang diberikan."
+  },
+  {
+    week: "WEEK 04",
+    title: "Evaluation & Development",
+    titleID: "Evaluasi dan Pengembangan",
+    desc: "Reviewing progress, evaluating results, and improving performance.",
+    descID: "Meninjau perkembangan, mengevaluasi hasil, dan meningkatkan kemampuan."
+  }
+];
+
+/* PHOTO GALLERY */
+
+const gallery = [
+  {
+    image: "assets/gallery-01.jpg",
+    title: "Office Activities",
+    titleID: "Aktivitas Kantor"
+  },
+  {
+    image: "assets/gallery-02.jpg",
+    title: "Content Creation",
+    titleID: "Pembuatan Konten"
+  },
+  {
+    image: "assets/gallery-03.jpg",
+    title: "Documentation",
+    titleID: "Dokumentasi"
+  },
+  {
+    image: "assets/gallery-04.jpg",
+    title: "Team Activities",
+    titleID: "Kegiatan Bersama Tim"
+  },
+  {
+    image: "assets/gallery-05.jpg",
+    title: "Work in Progress",
+    titleID: "Proses Pengerjaan"
+  },
+  {
+    image: "assets/gallery-06.jpg",
+    title: "Internship Memories",
+    titleID: "Kenangan PKL"
+  }
+];
+
+/* =================================
+   02. LANGUAGE SYSTEM
+================================= */
+
+let currentLanguage = "en";
+
+const translations = {
+  en: {
+    navAbout: "About",
+    navActivities: "Activities",
+    navProjects: "Projects",
+    navGallery: "Gallery",
+    navReports: "Reports",
+    portfolio: "Main Portfolio ↗",
+    heroEyebrow: "INTERNSHIP JOURNAL · 2026",
+    heroDesc: "A personal documentation of my professional journey, daily activities, projects, and experiences during my internship at DISKOMINFO Jepara.",
+    explore: "Explore My Journey ↗",
+    discover: "Discover More",
+    infoOrganization: "Organization",
+    infoEducation: "Education",
+    infoPeriod: "Internship Period",
+    aboutTitle: "Behind The Journey.",
+    aboutSub: "Getting to know my background, internship environment, and professional learning experience.",
+    activityTitle: "Everyday Progress.",
+    activitySub: "A closer look at my daily responsibilities and activities throughout the internship.",
+    filterAll: "All Activities",
+    filterContent: "Content",
+    filterAdmin: "Administration",
+    filterDoc: "Documentation",
+    projectTitle: "Selected Works.",
+    projectSub: "Selected projects and assignments completed during my internship.",
+    reportTitle: "Weekly Highlights.",
+    reportSub: "A summary of tasks, learning experiences, and accomplishments each week.",
+    galleryTitle: "Moments & Memories.",
+    gallerySub: "A visual archive of the moments and experiences that made this journey meaningful.",
+    footerDesc: "Documenting experiences. Building the future.",
+    backPortfolio: "← Back to Main Portfolio"
+  },
+
+  id: {
+    navAbout: "Tentang",
+    navActivities: "Kegiatan",
+    navProjects: "Proyek",
+    navGallery: "Galeri",
+    navReports: "Laporan",
+    portfolio: "Portofolio Utama ↗",
+    heroEyebrow: "JURNAL PKL · 2026",
+    heroDesc: "Dokumentasi perjalanan profesional saya, mulai dari kegiatan harian, proyek, hingga pengalaman selama melaksanakan PKL di DISKOMINFO Jepara.",
+    explore: "Jelajahi Perjalanan ↗",
+    discover: "Kenali Lebih Lanjut",
+    infoOrganization: "Instansi",
+    infoEducation: "Pendidikan",
+    infoPeriod: "Periode PKL",
+    aboutTitle: "Cerita Perjalanan.",
+    aboutSub: "Mengenal latar belakang, lingkungan PKL, dan pengalaman pembelajaran profesional saya.",
+    activityTitle: "Perkembangan Harian.",
+    activitySub: "Dokumentasi tanggung jawab dan kegiatan sehari-hari selama PKL.",
+    filterAll: "Semua Kegiatan",
+    filterContent: "Konten",
+    filterAdmin: "Administrasi",
+    filterDoc: "Dokumentasi",
+    projectTitle: "Hasil Karya.",
+    projectSub: "Pilihan proyek dan tugas yang dikerjakan selama masa PKL.",
+    reportTitle: "Rangkuman Mingguan.",
+    reportSub: "Rangkuman tugas, pengalaman belajar, dan pencapaian setiap minggu.",
+    galleryTitle: "Momen & Kenangan.",
+    gallerySub: "Arsip visual dari momen dan pengalaman yang menjadikan perjalanan ini berkesan.",
+    footerDesc: "Mengabadikan pengalaman. Membangun masa depan.",
+    backPortfolio: "← Kembali ke Portofolio Utama"
+  }
+};
+
+/* =================================
+   03. RENDER ACTIVITIES
+================================= */
+
+const activityGrid = document.getElementById("activityGrid");
+
+function renderActivities(filter = "all") {
+  const filtered = activities.filter(item =>
+    filter === "all" || item.category === filter
+  );
+
+  activityGrid.innerHTML = filtered.map(item => `
+    <article class="activity-card">
+      <div class="card-image">
+        <img src="${item.image}"
+             alt="${item.title}"
+             loading="lazy"
+             onerror="this.style.display='none'">
+      </div>
+      <div class="card-content">
+        <div class="card-meta">
+          <span>${item.date}</span>
+          <span>${item.category.toUpperCase()}</span>
+        </div>
+        <h3>${currentLanguage === "id" ? item.titleID : item.title}</h3>
+        <p>${currentLanguage === "id" ? item.descriptionID : item.description}</p>
+      </div>
+    </article>
+  `).join("");
+
+  document.getElementById("emptyMessage").style.display =
+    filtered.length ? "none" : "block";
+}
+
+document.querySelectorAll(".filter-btn").forEach(button => {
+  button.addEventListener("click", () => {
+    document.querySelectorAll(".filter-btn").forEach(btn =>
+      btn.classList.remove("active")
+    );
+
+    button.classList.add("active");
+    renderActivities(button.dataset.filter);
+  });
+});
+
+/* =================================
+   04. RENDER PROJECTS
+================================= */
+
+function renderProjects() {
+  document.getElementById("projectGrid").innerHTML =
+    projects.map(project => `
+      <article class="project-card">
+        <div class="card-image">
+          <img src="${project.image}"
+               alt="${project.title}"
+               loading="lazy"
+               onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-content">
+          <div class="card-meta">
+            <span>${project.number}</span>
+            <span>DISKOMINFO</span>
+          </div>
+
+          <h3>${currentLanguage === "id" ? project.titleID : project.title}</h3>
+
+          <p>${currentLanguage === "id" ? project.descriptionID : project.description}</p>
+
+          <div class="project-tags">
+            ${project.tags.map(tag => `<span>${tag}</span>`).join("")}
+          </div>
+        </div>
+      </article>
+    `).join("");
+}
+
+/* =================================
+   05. RENDER REPORTS
+================================= */
+
+function renderReports() {
+  document.getElementById("reportList").innerHTML =
+    reports.map(report => `
+      <article class="report-item">
+        <div class="report-week">${report.week}</div>
+
+        <div class="report-details">
+          <h3>${currentLanguage === "id" ? report.titleID : report.title}</h3>
+          <p>${currentLanguage === "id" ? report.descID : report.desc}</p>
+        </div>
+
+        <span class="report-arrow">↗</span>
+      </article>
+    `).join("");
+}
+
+/* =================================
+   06. RENDER GALLERY
+================================= */
+
+function renderGallery() {
+  document.getElementById("galleryGrid").innerHTML =
+    gallery.map((item,index) => `
+      <div class="gallery-card"
+           role="button"
+           tabindex="0"
+           aria-label="Open ${item.title}"
+           data-index="${index}">
+
+        <img src="${item.image}"
+             alt="${item.title}"
+             loading="lazy"
+             onerror="this.style.display='none'">
+
+        <div class="gallery-overlay">
+          <span>${currentLanguage === "id" ? item.titleID : item.title} ↗</span>
+        </div>
+
+      </div>
+    `).join("");
+
+  document.querySelectorAll(".gallery-card").forEach(card => {
+    const open = () => openLightbox(Number(card.dataset.index));
+
+    card.addEventListener("click", open);
+    card.addEventListener("keydown", e => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        open();
+      }
+    });
+  });
+}
+
+/* =================================
+   07. LIGHTBOX
+================================= */
+
+const lightbox = document.getElementById("lightbox");
+const lightboxImage = document.getElementById("lightboxImage");
+
+function openLightbox(index) {
+  lightboxImage.src = gallery[index].image;
+  lightboxImage.alt = gallery[index].title;
+  lightbox.classList.add("show");
+  document.body.classList.add("no-scroll");
+}
+
+function closeLightbox() {
+  lightbox.classList.remove("show");
+  document.body.classList.remove("no-scroll");
+  lightboxImage.src = "";
+}
+
+document.getElementById("lightboxClose")
+  .addEventListener("click", closeLightbox);
+
+lightbox.addEventListener("click", e => {
+  if (e.target === lightbox) closeLightbox();
+});
+
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape") closeLightbox();
+});
+
+/* =================================
+   08. LANGUAGE SWITCHER
+================================= */
+
+function updateLanguage() {
+  document.documentElement.lang = currentLanguage;
+
+  document.querySelectorAll("[data-i18n]").forEach(element => {
+    const key = element.dataset.i18n;
+    const value = translations[currentLanguage][key];
+
+    if (value) element.textContent = value;
+  });
+
+  document.getElementById("langBtn").textContent =
+    currentLanguage === "en" ? "EN / ID" : "ID / EN";
+
+  renderActivities(
+    document.querySelector(".filter-btn.active")?.dataset.filter || "all"
+  );
+
+  renderProjects();
+  renderReports();
+  renderGallery();
+}
+
+document.getElementById("langBtn").addEventListener("click", () => {
+  currentLanguage = currentLanguage === "en" ? "id" : "en";
+  updateLanguage();
+});
+
+/* =================================
+   09. MOBILE NAVIGATION
+================================= */
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+  navLinks.classList.toggle("open");
+  menuBtn.textContent = navLinks.classList.contains("open") ? "×" : "☰";
+});
+
+navLinks.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("open");
+    menuBtn.textContent = "☰";
+  });
+});
+
+/* =================================
+   10. SCROLL ANIMATION
+================================= */
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("visible");
+      observer.unobserve(entry.target);
+    }
+  });
+}, {
+  threshold: .12
+});
+
+function observeElements() {
+  document.querySelectorAll(".reveal:not(.visible)")
+    .forEach(element => observer.observe(element));
+}
+
+/* =================================
+   11. ACTIVE NAVIGATION
+================================= */
+
+const sections = document.querySelectorAll("header[id], section[id]");
+
+const navObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      document.querySelectorAll(".nav-links a").forEach(link => {
+        link.classList.toggle(
+          "active",
+          link.getAttribute("href") === "#" + entry.target.id
+        );
+      });
+    }
+  });
+}, {
+  rootMargin: "-35% 0px -55% 0px"
+});
+
+sections.forEach(section => navObserver.observe(section));
+
+/* =================================
+   12. INITIALIZE
+================================= */
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+renderActivities();
+renderProjects();
+renderReports();
+renderGallery();
+observeElements();
+
+</script>
+
+</body>
+</html>
