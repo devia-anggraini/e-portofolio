@@ -307,9 +307,7 @@ nav.sc .links{top:36px}
   <a href="index.html" class="logo">DEVIA<i>_</i></a>
   <button class="menu" id="menu" aria-label="Buka menu" aria-expanded="false">☰</button>
   <ul class="links" id="links">
-    <li><a href="index.html#home">Home</a></li><li><a href="index.html#about">Tentang</a></li><li><a href="index.html#skills">Skill</a></li>
-    <li><a href="index.html#projects">Project</a></li><li><a href="index.html#tasks">Tugas</a></li>
-    <li><a href="certifications.html" class="on">Sertifikat</a></li><li><a href="index.html#contact">Kontak</a></li>
+    <li><a href="index.html#home">Home</a></li><li><a href="index.html#about">Tentang</a></li><li><a href="index.html#projects">Project</a></li><li><a href="index.html#tasks">Tugas</a></li><li><a href="index.html#music">Musik</a></li><li><a href="certifications.html" class="on">Sertifikat</a></li><li><a href="jurnal-pkl.html">PKL</a></li><li><a href="index.html#contact">Kontak</a></li>
   </ul>
 </div></nav>
 
@@ -357,7 +355,7 @@ $('#cN').dataset.n=CERTS.length;$('#cK').dataset.n=cats.length;
 $('#fl').innerHTML=[['all','Semua',CERTS.length],...cats.map(k=>[k,k,CERTS.filter(c=>c.k===k).length])].map(x=>`<button class="ft${x[0]==='all'?' on':''}" data-k="${esc(x[0])}">${esc(x[1])}<i>${x[2]}</i></button>`).join('');
 let vis=[];function render(){
   const q=term.toLowerCase(),L=CERTS.map((c,i)=>({...c,i})).filter(c=>(cat==='all'||c.k===cat)&&(!q||(c.t+c.by+c.k).toLowerCase().includes(q)));
-  $('#cg').innerHTML=L.map((c,n)=>`<button class="cc" data-i="${c.i}" style="animation-delay:${n*.06}s"><div class="th">${c.img&&!/\.pdf$/i.test(c.img)?`<img src="${esc(c.img)}" alt="${esc(c.t)}" loading="lazy" onerror="this.remove()">`:''}<b>✦</b></div><div class="cb"><h3>${esc(c.t)}</h3><p>${esc(c.by)}</p><div class="tags"><span class="tg">${esc(c.k)}</span><span class="tg">${esc(c.d)}</span></div></div></button>`).join('');
+  $('#cg').innerHTML=L.map((c,n)=>`<button class="cc" data-i="${c.i}" style="animation-delay:${n*.06}s"><div class="th">${c.img&&!/\.pdf$/i.test(c.img)?`<img src="${esc(c.img)}" alt="${esc(c.t)}" loading="lazy" onerror="this.remove()">`:''}</div><div class="cb"><h3>${esc(c.t)}</h3><p>${esc(c.by)}</p><div class="tags"><span class="tg">${esc(c.k)}</span><span class="tg">${esc(c.d)}</span></div></div></button>`).join('');
   vis=L.map(c=>c.i);$('#none').style.display=L.length?'none':'block';
 }
 $('#fl').addEventListener('click',e=>{const b=e.target.closest('.ft');if(!b)return;$$('.ft').forEach(f=>f.classList.remove('on'));b.classList.add('on');cat=b.dataset.k;render()});
@@ -368,7 +366,7 @@ render();
 const lb=$('#lb');let last,pos=0;
 function show(p){
   pos=(p+vis.length)%vis.length;const c=CERTS[vis[pos]];
-  $('#lbm').innerHTML=!c.img?'<div class="th" style="border-radius:12px"><b>✦</b></div>':/\.pdf$/i.test(c.img)?`<iframe src="${esc(c.img)}" title="${esc(c.t)}"></iframe>`:`<img src="${esc(c.img)}" alt="${esc(c.t)}">`;
+  $('#lbm').innerHTML=!c.img?'<div class="th" style="border-radius:12px"></div>':/\.pdf$/i.test(c.img)?`<iframe src="${esc(c.img)}" title="${esc(c.t)}"></iframe>`:`<img src="${esc(c.img)}" alt="${esc(c.t)}">`;
   $('#lbt').textContent=c.t;$('#lbp').textContent=c.d+' · '+c.k+' · '+(pos+1)+' dari '+vis.length;
   const l=c.link||c.img;$('#lbl').style.display=l?'':'none';if(l)$('#lbl').href=l;
   $('#lbb').style.display=$('#lbn').style.display=vis.length>1?'':'none';
@@ -421,10 +419,10 @@ if(matchMedia('(hover:hover)').matches&&!RM){let mx=innerWidth*.6,my=innerHeight
   new MutationObserver(mv).observe(ul,{attributes:true,subtree:true,attributeFilter:['class']});
   addEventListener('resize',mv);addEventListener('load',mv);document.fonts&&document.fonts.ready.then(mv);
   ul.addEventListener('pointerdown',e=>{const a=e.target.closest('a');if(!a||RM)return;const r=a.getBoundingClientRect(),s=document.createElement('span');s.className='rp';s.style.left=e.clientX-r.left+'px';s.style.top=e.clientY-r.top+'px';a.append(s);setTimeout(()=>s.remove(),650)});
-  const cur=/certifications\.html$/.test(location.pathname)?'certifications.html':'index.html';
+  const cur=(location.pathname.split('/').pop()||'index').replace(/\.html$/,'')+'.html';
   document.addEventListener('click',e=>{
     const a=e.target.closest('a[href]');if(!a||a.target==='_blank'||e.metaKey||e.ctrlKey||e.shiftKey)return;
-    const m=a.getAttribute('href').match(/^(index|certifications)\.html(#.*)?$/);if(!m)return;
+    const m=a.getAttribute('href').match(/^(index|certifications|jurnal-pkl)\.html(#.*)?$/);if(!m)return;
     if(m[1]+'.html'===cur){if(m[2]){e.preventDefault();const t=$(m[2]);t&&t.scrollIntoView({behavior:RM?'auto':'smooth'})}else if(!m[2]){e.preventDefault();scrollTo({top:0,behavior:RM?'auto':'smooth'})}return}
     if(RM)return;e.preventDefault();pt.classList.add('in');setTimeout(()=>{location.href=a.getAttribute('href')},520);
   });
