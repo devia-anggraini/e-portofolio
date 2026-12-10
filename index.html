@@ -51,7 +51,7 @@ nav.sc{background:rgba(7,10,13,.8);backdrop-filter:blur(16px);border-color:var(-
 .hero h1{font-size:clamp(52px,8.4vw,112px);font-weight:700;margin:26px 0 18px;letter-spacing:-.045em;line-height:.95}
 .hero h1 span{display:block;overflow:hidden;padding-bottom:.08em}
 .hero h1 em{font-style:normal;display:inline-block;transform:translateY(105%)}
-body.go .hero h1 em{animation:up .9s var(--ease) forwards}
+body.ready .hero h1 em{animation:up .9s var(--ease) forwards}
 .hero h1 span:nth-child(2) em{animation-delay:.12s;background:linear-gradient(100deg,var(--ac),var(--cy));-webkit-background-clip:text;background-clip:text;color:transparent}
 @keyframes up{to{transform:none}}
 .role{font:500 clamp(18px,2.4vw,24px) "Space Grotesk";color:var(--mu);min-height:1.6em}
@@ -515,7 +515,7 @@ if(!RM&&matchMedia('(hover:hover)').matches){
 function scr(el,txt){if(RM)return;const ch='!<>-_/[]{}=+*^?#01';let f=0;const t=setInterval(()=>{el.textContent=txt.split('').map((c,i)=>i<f/2?c:ch[Math.random()*ch.length|0]).join('');if(++f>txt.length*2+2){el.textContent=txt;clearInterval(t)}},40)}
 function boot(){
   const L=['> memulai devia_portfolio','> memuat jaringan .......... ok','> memuat project .......... ok','> memuat tugas .......... ok','> akses diberikan'],pre=$('#boot'),f=$('#lbf');let i=0;
-  function fin(){$('#loader').classList.add('hide');document.body.classList.add('go');typer();counters();setTimeout(()=>scr($('.hero h1 span:nth-child(2) em'),'Devia.'),500)}
+  function fin(){$('#loader').classList.add('hide');document.body.classList.add('ready');typer();counters();setTimeout(()=>scr($('.hero h1 span:nth-child(2) em'),'Devia.'),500)}
   if(RM){fin();return}
   (function s(){pre.textContent+=(i?'\n':'')+L[i];f.style.width=(++i/L.length*100)+'%';i<L.length?setTimeout(s,260):setTimeout(fin,450)})();
 }
